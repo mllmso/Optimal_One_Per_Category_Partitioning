@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>JS Validate OPC Solution</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 24px; background: #fafafa; color: #222; }
+  h1 { font-size: 22px; margin: 0 0 8px; }
+  .lead { color: #555; max-width: 820px; font-size: 14px; line-height: 1.55; margin-bottom: 18px; }
+  .lead p { margin: 0 0 6px; }
+  .lead ul { margin: 6px 0 0 20px; padding: 0; }
+  .panel { background: #fff; border: 1px solid #e3e3e3; border-radius: 8px; padding: 16px; margin-bottom: 18px; }
+  .row { display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-end; }
+  label { font-size: 13px; font-weight: 600; }
+  input[type=file] { font-size: 13px; }
+  .rootline { font-size: 13px; color: #333; margin-bottom: 10px; }
+  .rootline code { background: #f0f0f0; padding: 1px 6px; border-radius: 3px; }
+  .badge { font-size: 11px; color: #666; margin-left: 6px; }
+  table { border-collapse: collapse; width: 100%; background: #fff; font-size: 13px; }
+  th, td { border: 1px solid #e3e3e3; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; font-weight: 600; position: sticky; top: 0; }
+  th:first-child, td:first-child,
+  th:nth-child(3), td:nth-child(3),
+  th:nth-child(4), td:nth-child(4),
+  th:nth-child(5), td:nth-child(5),
+  th:nth-child(6), td:nth-child(6),
+  th:nth-child(7), td:nth-child(7) { text-align: center; }
+  th:first-child, td:first-child { width: 40px; color: #666; }
+  td.ok { color: #1a7f37; font-weight: 700; }
+  td.no { color: #cf222e; font-weight: 700; }
+  td.err { color: #cf222e; font-size: 12px; }
+  tr.row-err { background: #fff0f0; }
+  .muted { color: #888; font-size: 12px; }
+  button { font-size: 13px; padding: 6px 12px; border: 1px solid #ccc; background: #f6f6f6; border-radius: 6px; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  #summary { font-size: 13px; margin: 10px 0 14px; color: #333; }
+  code { background: #eef1f4; padding: 1px 6px; border-radius: 4px; font-size: 12.5px; color: #444; }
+</style>
+</head>
+<body>
+
+<h1>JS Validate OPC Solution</h1>
+
+<div class="lead">
+  <p>This page validates an <strong>Optimal One-Per-Category Partitioning</strong> solution against its instance, using global item indices.</p>
+  <p>We compare the indices / values of the <strong>M subsets</strong> with those of the <strong>C categories</strong>.</p>
+  <br>
+  <p><strong>Optimal</strong> when:</p>
+  <ul>
+    <li>each subset contains <strong>exactly one item per category</strong>,</li>
+    <li><strong>each item is used exactly once</strong> across all subsets,</li>
+    <li>all subset sums satisfy <code>max - min &lt;= 1</code>.</li>
+  </ul>
+</div>
+
+<div class="panel">
+  <div class="rootline">Source: <code id="rootLabel">—</code></div>
+  <div class="row">
+    <div>
+      <label for="dirInput">Load a folder</label> <span class="badge">(instances + solutions)</span><br>
+      <input type="file" id="dirInput" webkitdirectory directory multiple>
+    </div>
+    <div>
+      <button id="runBtn" disabled>Validate</button>
+    </div>
+  </div>
+</div>
+
+<div class="panel">
+  <div id="summary" class="muted">Load a folder, then click Validate all.</div>
+  <table>
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Filename</th>
+        <th>Sum min</th>
+        <th>Sum max</th>
+        <th>Disc.</th>
+        <th>Optimal</th>
+        <th>Errors</th>
+      </tr>
+    </thead>
+    <tbody id="results">
+      <tr><td colspan="7" class="muted">No results yet.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  const instances = new Map();
+  const solutions = [];
+  let rootName = "—";
+
+  const dirInput  = document.getElementById("dirInput");
+  const runBtn    = document.getElementById("runBtn");
+  const results   = document.getElementById("results");
+  const summary   = document.getElementById("summary");
+  const rootLabel = document.getElementById("rootLabel");
+
+  function setRoot(txt) { rootName = txt || "—"; rootLabel.textContent = rootName; }
+
+  function updateRunState() {
+    runBtn.disabled = solutions.length === 0;
+    if (solutions.length === 0) {
+      summary.textContent = "Load a folder, then click Validate all.";
+      summary.className = "muted";
+    } else {
+      summary.textContent = `${solutions.length} solution(s) ready to validate.`;
+      summary.className = "";
+    }
+  }
+
+  function resetResults() {
+    results.innerHTML = '<tr><td colspan="7" class="muted">No results yet.</td></tr>';
+  }
+
+  function baseOf(filename) {
+    return filename.replace(/_(instance|solution)\.json$/i, "").replace(/\.json$/i, "");
+  }
+  function baseName(filename) {
+    const slash = filename.lastIndexOf("/");
+    return slash >= 0 ? filename.slice(slash + 1) : filename;
+  }
+
+  dirInput.addEventListener("change", async () => {
+    resetResults();
+    solutions.length = 0;
+    instances.clear();
+
+    const files = dirInput.files ? Array.from(dirInput.files) : [];
+    if (files.length === 0) { updateRunState(); return; }
+
+    const firstPath = files[0].webkitRelativePath || files[0].name;
+    setRoot(firstPath.split("/")[0] || "(folder upload)");
+
+    for (const f of files) {
+      const rel = f.webkitRelativePath || f.name;
+      const base = baseName(rel);
+      if (!base.endsWith(".json")) continue;
+
+      if (base.includes("_instance.json")) {
+        const key = baseOf(base);
+        try {
+          const inst = parseInstance(JSON.parse(await f.text()));
+          instances.set(key, { instanceName: base, instance: inst, instanceError: null });
+        } catch (e) {
+          instances.set(key, { instanceName: base, instance: null, instanceError: e.message });
+        }
+      } else if (base.includes("_solution.json")) {
+        let raw = null, parseError = null;
+        try { raw = JSON.parse(await f.text()); } catch (e) { parseError = e.message; }
+        solutions.push({ name: rel, key: baseOf(base), raw, parseError });
+      }
+    }
+    solutions.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: "base" }));
+    updateRunState();
+  });
+
+  runBtn.addEventListener("click", () => {
+    results.innerHTML = "";
+    let total = 0, okCount = 0;
+    for (const sol of solutions) {
+      total++;
+      let display = sol.name;
+      if (rootName !== "—" && display.startsWith(rootName + "/")) display = display.slice(rootName.length + 1);
+
+      const instEntry = instances.get(sol.key);
+      if (!instEntry) {
+        results.appendChild(rowError(total, display, "no matching instance for key '" + sol.key + "'"));
+        continue;
+      }
+      if (!instEntry.instance) {
+        results.appendChild(rowError(total, display, "instance parse error: " + (instEntry.instanceError || "unknown")));
+        continue;
+      }
+
+      const { tr, optimal } = validateOne(display, sol, instEntry.instance, total);
+      if (optimal) okCount++;
+      results.appendChild(tr);
+    }
+    summary.textContent = `Checked ${total} solution(s) — Optimal: ${okCount}; Fail: ${total - okCount}.`;
+    summary.className = okCount === total ? "" : "muted";
+  });
+
+  function parseInstance(raw) {
+    if (!raw || !Array.isArray(raw.categories)) throw new Error("no categories[]");
+    const flat = [];
+    for (const cat of raw.categories) {
+      const items = Array.isArray(cat.items) ? cat.items : (Array.isArray(cat) ? cat : null);
+      if (!items) throw new Error("category without items[]");
+      for (const it of items) {
+        const v = (it && typeof it === "object" && "value" in it) ? it.value : it;
+        flat.push(Number(v));
+      }
+    }
+    const C = raw.categories.length;
+    const first = raw.categories[0];
+    const M = first ? (Array.isArray(first.items) ? first.items.length : first.length) : 0;
+    if (flat.length !== C * M) throw new Error(`flat length ${flat.length} != C*M ${C * M}`);
+    return { C, M, flat };
+  }
+
+  function validateOne(displayName, sol, inst, idx) {
+    if (!sol.raw) return { tr: rowError(idx, displayName, "parse error: " + (sol.parseError || "unknown")), optimal: false };
+    const subsets = sol.raw.subsets;
+    if (!Array.isArray(subsets)) return { tr: rowError(idx, displayName, "no subsets[]"), optimal: false };
+
+    const { C, M, flat } = inst;
+    const total = C * M;
+    const used = new Uint8Array(total);
+    const sums = [];
+    const errors = [];
+
+    if (subsets.length !== M) errors.push(`subsets=${subsets.length} expected M=${M}`);
+
+    for (let si = 0; si < subsets.length; si++) {
+      const ss = subsets[si];
+      const sid = (ss.id != null) ? ss.id : (ss.subset_id != null ? ss.subset_id : (si + 1));
+      const items = ss.items;
+      if (!Array.isArray(items)) { errors.push(`subset #${sid}: no items[]`); continue; }
+      if (items.length !== C) { errors.push(`subset #${sid}: ${items.length} items, expected C=${C}`); continue; }
+
+      let sum = 0;
+      for (let k = 0; k < C; k++) {
+        const it = items[k];
+        const g = Number(it.item_index);
+        const cat = Number(it.category);
+        const val = Number(it.value);
+        const expectedCat = Math.floor(g / M) + 1;
+
+        if (!Number.isInteger(g) || g < 0 || g >= total) {
+          errors.push(`subset #${sid} pos ${k}: item_index ${it.item_index} out of [0,${total - 1}]`);
+          continue;
+        }
+        if (used[g]) { errors.push(`subset #${sid} pos ${k}: item_index ${g} already used`); continue; }
+        used[g] = 1;
+
+        if (cat !== expectedCat) errors.push(`subset #${sid} pos ${k}: category ${cat} != floor(${g}/${M})+1=${expectedCat}`);
+        if (val !== flat[g]) errors.push(`subset #${sid} pos ${k}: value ${val} != flat[${g}]=${flat[g]}`);
+        sum += flat[g];
+      }
+      sums.push(sum);
+    }
+
+    let missing = 0;
+    for (let g = 0; g < total; g++) if (!used[g]) missing++;
+    if (missing > 0) errors.push(`${missing} item_index never used (expected all ${total})`);
+
+    const minS = sums.length ? Math.min(...sums) : null;
+    const maxS = sums.length ? Math.max(...sums) : null;
+    const disc = (minS != null && maxS != null) ? (maxS - minS) : null;
+    const optimal = errors.length === 0 && disc !== null && disc <= 1;
+
+    return { tr: rowOk(idx, displayName, minS, maxS, disc, optimal, errors), optimal };
+  }
+
+  function rowOk(idx, name, minS, maxS, disc, optimal, errors) {
+    const tr = document.createElement("tr");
+    if (errors.length) tr.className = "row-err";
+    tr.appendChild(cell(idx));
+    tr.appendChild(cell(name));
+    tr.appendChild(cell(minS == null ? "-" : minS));
+    tr.appendChild(cell(maxS == null ? "-" : maxS));
+    tr.appendChild(cell(disc == null ? "-" : disc));
+    const optTd = document.createElement("td");
+    optTd.textContent = optimal ? "yes" : "no";
+    optTd.className = optimal ? "ok" : "no";
+    tr.appendChild(optTd);
+    const errTd = document.createElement("td");
+    if (errors.length === 0) errTd.textContent = "-";
+    else {
+      errTd.className = "err";
+      errTd.textContent = errors.slice(0, 8).join(" ; ") + (errors.length > 8 ? ` ; (+${errors.length - 8} more)` : "");
+    }
+    tr.appendChild(errTd);
+    return tr;
+  }
+
+  function rowError(idx, name, msg) {
+    const tr = document.createElement("tr");
+    tr.className = "row-err";
+    tr.appendChild(cell(idx));
+    tr.appendChild(cell(name));
+    tr.appendChild(cell("-"));
+    tr.appendChild(cell("-"));
+    tr.appendChild(cell("-"));
+    const optTd = document.createElement("td");
+    optTd.textContent = "no"; optTd.className = "no";
+    tr.appendChild(optTd);
+    const errTd = document.createElement("td");
+    errTd.className = "err"; errTd.textContent = msg;
+    tr.appendChild(errTd);
+    return tr;
+  }
+
+  function cell(text) {
+    const td = document.createElement("td");
+    td.textContent = String(text);
+    return td;
+  }
+})();
+</script>
+</body>
+</html>

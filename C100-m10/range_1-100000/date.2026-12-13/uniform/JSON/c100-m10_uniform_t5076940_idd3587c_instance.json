@@ -1,0 +1,4642 @@
+{
+    "metadata": {
+        "problem_type": "One-Per-Category Partitioning",
+        "directory": "C100-m10/range_1-100000/date.2026-12-13/uniform/JSON",
+        "structure": {
+            "(C) categories": 100,
+            "(M) items_per_category": 10
+        },
+        "distribution": {
+            "type": "uniform",
+            "range": [
+                1,
+                100000
+            ],
+            "generated": {
+                "by": "random.org",
+                "source": "https://www.random.org/integer-sets/?sets=1&num=1000&min=1&max=100000&seqnos=on&commas=on&order=index&format=html&rnd=date.2026-12-13",
+                "seed": {
+                    "used": false,
+                    "value": null,
+                    "source": null
+                }
+            }
+        },
+        "stats": {
+            "values": {
+                "min": 70,
+                "max": 99907
+            },
+            "total": {
+                "items": 1000,
+                "sum": 50769399
+            },
+            "target": {
+                "floor": 5076939,
+                "ceil": 5076940
+            }
+        }
+    },
+    "categories": [
+        {
+            "id": 1,
+            "sum": 408795,
+            "items": [
+                {
+                    "index": 0,
+                    "value": 65183
+                },
+                {
+                    "index": 1,
+                    "value": 13055
+                },
+                {
+                    "index": 2,
+                    "value": 69072
+                },
+                {
+                    "index": 3,
+                    "value": 29401
+                },
+                {
+                    "index": 4,
+                    "value": 17996
+                },
+                {
+                    "index": 5,
+                    "value": 11374
+                },
+                {
+                    "index": 6,
+                    "value": 9884
+                },
+                {
+                    "index": 7,
+                    "value": 17865
+                },
+                {
+                    "index": 8,
+                    "value": 91275
+                },
+                {
+                    "index": 9,
+                    "value": 83690
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "sum": 567350,
+            "items": [
+                {
+                    "index": 10,
+                    "value": 44729
+                },
+                {
+                    "index": 11,
+                    "value": 45104
+                },
+                {
+                    "index": 12,
+                    "value": 58322
+                },
+                {
+                    "index": 13,
+                    "value": 49096
+                },
+                {
+                    "index": 14,
+                    "value": 89092
+                },
+                {
+                    "index": 15,
+                    "value": 73147
+                },
+                {
+                    "index": 16,
+                    "value": 14041
+                },
+                {
+                    "index": 17,
+                    "value": 49186
+                },
+                {
+                    "index": 18,
+                    "value": 88102
+                },
+                {
+                    "index": 19,
+                    "value": 56531
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "sum": 525823,
+            "items": [
+                {
+                    "index": 20,
+                    "value": 41159
+                },
+                {
+                    "index": 21,
+                    "value": 95184
+                },
+                {
+                    "index": 22,
+                    "value": 79133
+                },
+                {
+                    "index": 23,
+                    "value": 77515
+                },
+                {
+                    "index": 24,
+                    "value": 4904
+                },
+                {
+                    "index": 25,
+                    "value": 62704
+                },
+                {
+                    "index": 26,
+                    "value": 7147
+                },
+                {
+                    "index": 27,
+                    "value": 51795
+                },
+                {
+                    "index": 28,
+                    "value": 12129
+                },
+                {
+                    "index": 29,
+                    "value": 94153
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "sum": 305582,
+            "items": [
+                {
+                    "index": 30,
+                    "value": 70836
+                },
+                {
+                    "index": 31,
+                    "value": 74973
+                },
+                {
+                    "index": 32,
+                    "value": 5800
+                },
+                {
+                    "index": 33,
+                    "value": 2094
+                },
+                {
+                    "index": 34,
+                    "value": 16381
+                },
+                {
+                    "index": 35,
+                    "value": 23117
+                },
+                {
+                    "index": 36,
+                    "value": 2515
+                },
+                {
+                    "index": 37,
+                    "value": 14441
+                },
+                {
+                    "index": 38,
+                    "value": 14190
+                },
+                {
+                    "index": 39,
+                    "value": 81235
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "sum": 426353,
+            "items": [
+                {
+                    "index": 40,
+                    "value": 14668
+                },
+                {
+                    "index": 41,
+                    "value": 71591
+                },
+                {
+                    "index": 42,
+                    "value": 24373
+                },
+                {
+                    "index": 43,
+                    "value": 64106
+                },
+                {
+                    "index": 44,
+                    "value": 55440
+                },
+                {
+                    "index": 45,
+                    "value": 63711
+                },
+                {
+                    "index": 46,
+                    "value": 55166
+                },
+                {
+                    "index": 47,
+                    "value": 24676
+                },
+                {
+                    "index": 48,
+                    "value": 42139
+                },
+                {
+                    "index": 49,
+                    "value": 10483
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "sum": 616590,
+            "items": [
+                {
+                    "index": 50,
+                    "value": 61455
+                },
+                {
+                    "index": 51,
+                    "value": 87004
+                },
+                {
+                    "index": 52,
+                    "value": 9692
+                },
+                {
+                    "index": 53,
+                    "value": 91220
+                },
+                {
+                    "index": 54,
+                    "value": 70963
+                },
+                {
+                    "index": 55,
+                    "value": 91417
+                },
+                {
+                    "index": 56,
+                    "value": 93180
+                },
+                {
+                    "index": 57,
+                    "value": 70
+                },
+                {
+                    "index": 58,
+                    "value": 50496
+                },
+                {
+                    "index": 59,
+                    "value": 61093
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "sum": 587038,
+            "items": [
+                {
+                    "index": 60,
+                    "value": 71197
+                },
+                {
+                    "index": 61,
+                    "value": 52068
+                },
+                {
+                    "index": 62,
+                    "value": 52147
+                },
+                {
+                    "index": 63,
+                    "value": 38731
+                },
+                {
+                    "index": 64,
+                    "value": 41489
+                },
+                {
+                    "index": 65,
+                    "value": 40968
+                },
+                {
+                    "index": 66,
+                    "value": 53914
+                },
+                {
+                    "index": 67,
+                    "value": 87421
+                },
+                {
+                    "index": 68,
+                    "value": 66997
+                },
+                {
+                    "index": 69,
+                    "value": 82106
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "sum": 573612,
+            "items": [
+                {
+                    "index": 70,
+                    "value": 33668
+                },
+                {
+                    "index": 71,
+                    "value": 14489
+                },
+                {
+                    "index": 72,
+                    "value": 95362
+                },
+                {
+                    "index": 73,
+                    "value": 47254
+                },
+                {
+                    "index": 74,
+                    "value": 97243
+                },
+                {
+                    "index": 75,
+                    "value": 56865
+                },
+                {
+                    "index": 76,
+                    "value": 78084
+                },
+                {
+                    "index": 77,
+                    "value": 81358
+                },
+                {
+                    "index": 78,
+                    "value": 17926
+                },
+                {
+                    "index": 79,
+                    "value": 51363
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "sum": 643479,
+            "items": [
+                {
+                    "index": 80,
+                    "value": 69415
+                },
+                {
+                    "index": 81,
+                    "value": 79466
+                },
+                {
+                    "index": 82,
+                    "value": 68847
+                },
+                {
+                    "index": 83,
+                    "value": 94095
+                },
+                {
+                    "index": 84,
+                    "value": 53755
+                },
+                {
+                    "index": 85,
+                    "value": 28835
+                },
+                {
+                    "index": 86,
+                    "value": 61303
+                },
+                {
+                    "index": 87,
+                    "value": 80055
+                },
+                {
+                    "index": 88,
+                    "value": 65710
+                },
+                {
+                    "index": 89,
+                    "value": 41998
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "sum": 488946,
+            "items": [
+                {
+                    "index": 90,
+                    "value": 23084
+                },
+                {
+                    "index": 91,
+                    "value": 51920
+                },
+                {
+                    "index": 92,
+                    "value": 80207
+                },
+                {
+                    "index": 93,
+                    "value": 25334
+                },
+                {
+                    "index": 94,
+                    "value": 52968
+                },
+                {
+                    "index": 95,
+                    "value": 28507
+                },
+                {
+                    "index": 96,
+                    "value": 6883
+                },
+                {
+                    "index": 97,
+                    "value": 70999
+                },
+                {
+                    "index": 98,
+                    "value": 79127
+                },
+                {
+                    "index": 99,
+                    "value": 69917
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "sum": 425536,
+            "items": [
+                {
+                    "index": 100,
+                    "value": 28502
+                },
+                {
+                    "index": 101,
+                    "value": 27274
+                },
+                {
+                    "index": 102,
+                    "value": 26940
+                },
+                {
+                    "index": 103,
+                    "value": 41241
+                },
+                {
+                    "index": 104,
+                    "value": 37893
+                },
+                {
+                    "index": 105,
+                    "value": 86208
+                },
+                {
+                    "index": 106,
+                    "value": 72674
+                },
+                {
+                    "index": 107,
+                    "value": 26320
+                },
+                {
+                    "index": 108,
+                    "value": 66100
+                },
+                {
+                    "index": 109,
+                    "value": 12384
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "sum": 458946,
+            "items": [
+                {
+                    "index": 110,
+                    "value": 63459
+                },
+                {
+                    "index": 111,
+                    "value": 7535
+                },
+                {
+                    "index": 112,
+                    "value": 41634
+                },
+                {
+                    "index": 113,
+                    "value": 61618
+                },
+                {
+                    "index": 114,
+                    "value": 30812
+                },
+                {
+                    "index": 115,
+                    "value": 21161
+                },
+                {
+                    "index": 116,
+                    "value": 66855
+                },
+                {
+                    "index": 117,
+                    "value": 39487
+                },
+                {
+                    "index": 118,
+                    "value": 81770
+                },
+                {
+                    "index": 119,
+                    "value": 44615
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "sum": 422120,
+            "items": [
+                {
+                    "index": 120,
+                    "value": 32839
+                },
+                {
+                    "index": 121,
+                    "value": 78985
+                },
+                {
+                    "index": 122,
+                    "value": 22042
+                },
+                {
+                    "index": 123,
+                    "value": 6514
+                },
+                {
+                    "index": 124,
+                    "value": 71270
+                },
+                {
+                    "index": 125,
+                    "value": 41623
+                },
+                {
+                    "index": 126,
+                    "value": 51184
+                },
+                {
+                    "index": 127,
+                    "value": 15702
+                },
+                {
+                    "index": 128,
+                    "value": 26347
+                },
+                {
+                    "index": 129,
+                    "value": 75614
+                }
+            ]
+        },
+        {
+            "id": 14,
+            "sum": 391615,
+            "items": [
+                {
+                    "index": 130,
+                    "value": 41755
+                },
+                {
+                    "index": 131,
+                    "value": 49092
+                },
+                {
+                    "index": 132,
+                    "value": 94271
+                },
+                {
+                    "index": 133,
+                    "value": 56562
+                },
+                {
+                    "index": 134,
+                    "value": 68754
+                },
+                {
+                    "index": 135,
+                    "value": 60996
+                },
+                {
+                    "index": 136,
+                    "value": 10285
+                },
+                {
+                    "index": 137,
+                    "value": 741
+                },
+                {
+                    "index": 138,
+                    "value": 2735
+                },
+                {
+                    "index": 139,
+                    "value": 6424
+                }
+            ]
+        },
+        {
+            "id": 15,
+            "sum": 563284,
+            "items": [
+                {
+                    "index": 140,
+                    "value": 72225
+                },
+                {
+                    "index": 141,
+                    "value": 22583
+                },
+                {
+                    "index": 142,
+                    "value": 95772
+                },
+                {
+                    "index": 143,
+                    "value": 95493
+                },
+                {
+                    "index": 144,
+                    "value": 70019
+                },
+                {
+                    "index": 145,
+                    "value": 77347
+                },
+                {
+                    "index": 146,
+                    "value": 19440
+                },
+                {
+                    "index": 147,
+                    "value": 10883
+                },
+                {
+                    "index": 148,
+                    "value": 419
+                },
+                {
+                    "index": 149,
+                    "value": 99103
+                }
+            ]
+        },
+        {
+            "id": 16,
+            "sum": 518817,
+            "items": [
+                {
+                    "index": 150,
+                    "value": 91150
+                },
+                {
+                    "index": 151,
+                    "value": 39622
+                },
+                {
+                    "index": 152,
+                    "value": 58511
+                },
+                {
+                    "index": 153,
+                    "value": 14869
+                },
+                {
+                    "index": 154,
+                    "value": 86694
+                },
+                {
+                    "index": 155,
+                    "value": 55347
+                },
+                {
+                    "index": 156,
+                    "value": 22465
+                },
+                {
+                    "index": 157,
+                    "value": 68807
+                },
+                {
+                    "index": 158,
+                    "value": 31922
+                },
+                {
+                    "index": 159,
+                    "value": 49430
+                }
+            ]
+        },
+        {
+            "id": 17,
+            "sum": 498073,
+            "items": [
+                {
+                    "index": 160,
+                    "value": 96336
+                },
+                {
+                    "index": 161,
+                    "value": 68359
+                },
+                {
+                    "index": 162,
+                    "value": 28828
+                },
+                {
+                    "index": 163,
+                    "value": 60993
+                },
+                {
+                    "index": 164,
+                    "value": 29658
+                },
+                {
+                    "index": 165,
+                    "value": 50051
+                },
+                {
+                    "index": 166,
+                    "value": 73598
+                },
+                {
+                    "index": 167,
+                    "value": 13554
+                },
+                {
+                    "index": 168,
+                    "value": 50411
+                },
+                {
+                    "index": 169,
+                    "value": 26285
+                }
+            ]
+        },
+        {
+            "id": 18,
+            "sum": 440309,
+            "items": [
+                {
+                    "index": 170,
+                    "value": 23522
+                },
+                {
+                    "index": 171,
+                    "value": 35216
+                },
+                {
+                    "index": 172,
+                    "value": 33349
+                },
+                {
+                    "index": 173,
+                    "value": 96863
+                },
+                {
+                    "index": 174,
+                    "value": 71768
+                },
+                {
+                    "index": 175,
+                    "value": 3909
+                },
+                {
+                    "index": 176,
+                    "value": 58659
+                },
+                {
+                    "index": 177,
+                    "value": 50579
+                },
+                {
+                    "index": 178,
+                    "value": 30816
+                },
+                {
+                    "index": 179,
+                    "value": 35628
+                }
+            ]
+        },
+        {
+            "id": 19,
+            "sum": 691534,
+            "items": [
+                {
+                    "index": 180,
+                    "value": 57599
+                },
+                {
+                    "index": 181,
+                    "value": 95304
+                },
+                {
+                    "index": 182,
+                    "value": 95172
+                },
+                {
+                    "index": 183,
+                    "value": 84330
+                },
+                {
+                    "index": 184,
+                    "value": 93120
+                },
+                {
+                    "index": 185,
+                    "value": 21170
+                },
+                {
+                    "index": 186,
+                    "value": 36153
+                },
+                {
+                    "index": 187,
+                    "value": 67703
+                },
+                {
+                    "index": 188,
+                    "value": 63574
+                },
+                {
+                    "index": 189,
+                    "value": 77409
+                }
+            ]
+        },
+        {
+            "id": 20,
+            "sum": 575742,
+            "items": [
+                {
+                    "index": 190,
+                    "value": 54255
+                },
+                {
+                    "index": 191,
+                    "value": 42336
+                },
+                {
+                    "index": 192,
+                    "value": 9911
+                },
+                {
+                    "index": 193,
+                    "value": 65264
+                },
+                {
+                    "index": 194,
+                    "value": 38808
+                },
+                {
+                    "index": 195,
+                    "value": 86996
+                },
+                {
+                    "index": 196,
+                    "value": 49557
+                },
+                {
+                    "index": 197,
+                    "value": 78703
+                },
+                {
+                    "index": 198,
+                    "value": 87589
+                },
+                {
+                    "index": 199,
+                    "value": 62323
+                }
+            ]
+        },
+        {
+            "id": 21,
+            "sum": 418902,
+            "items": [
+                {
+                    "index": 200,
+                    "value": 40898
+                },
+                {
+                    "index": 201,
+                    "value": 9500
+                },
+                {
+                    "index": 202,
+                    "value": 12758
+                },
+                {
+                    "index": 203,
+                    "value": 77731
+                },
+                {
+                    "index": 204,
+                    "value": 84314
+                },
+                {
+                    "index": 205,
+                    "value": 34787
+                },
+                {
+                    "index": 206,
+                    "value": 26196
+                },
+                {
+                    "index": 207,
+                    "value": 67236
+                },
+                {
+                    "index": 208,
+                    "value": 4570
+                },
+                {
+                    "index": 209,
+                    "value": 60912
+                }
+            ]
+        },
+        {
+            "id": 22,
+            "sum": 448797,
+            "items": [
+                {
+                    "index": 210,
+                    "value": 94067
+                },
+                {
+                    "index": 211,
+                    "value": 11567
+                },
+                {
+                    "index": 212,
+                    "value": 53446
+                },
+                {
+                    "index": 213,
+                    "value": 79152
+                },
+                {
+                    "index": 214,
+                    "value": 2896
+                },
+                {
+                    "index": 215,
+                    "value": 45068
+                },
+                {
+                    "index": 216,
+                    "value": 50369
+                },
+                {
+                    "index": 217,
+                    "value": 33050
+                },
+                {
+                    "index": 218,
+                    "value": 26583
+                },
+                {
+                    "index": 219,
+                    "value": 52599
+                }
+            ]
+        },
+        {
+            "id": 23,
+            "sum": 594797,
+            "items": [
+                {
+                    "index": 220,
+                    "value": 72845
+                },
+                {
+                    "index": 221,
+                    "value": 68693
+                },
+                {
+                    "index": 222,
+                    "value": 79865
+                },
+                {
+                    "index": 223,
+                    "value": 40826
+                },
+                {
+                    "index": 224,
+                    "value": 67370
+                },
+                {
+                    "index": 225,
+                    "value": 58173
+                },
+                {
+                    "index": 226,
+                    "value": 29699
+                },
+                {
+                    "index": 227,
+                    "value": 92880
+                },
+                {
+                    "index": 228,
+                    "value": 12944
+                },
+                {
+                    "index": 229,
+                    "value": 71502
+                }
+            ]
+        },
+        {
+            "id": 24,
+            "sum": 375361,
+            "items": [
+                {
+                    "index": 230,
+                    "value": 29264
+                },
+                {
+                    "index": 231,
+                    "value": 17551
+                },
+                {
+                    "index": 232,
+                    "value": 50921
+                },
+                {
+                    "index": 233,
+                    "value": 34883
+                },
+                {
+                    "index": 234,
+                    "value": 9851
+                },
+                {
+                    "index": 235,
+                    "value": 57194
+                },
+                {
+                    "index": 236,
+                    "value": 56264
+                },
+                {
+                    "index": 237,
+                    "value": 23072
+                },
+                {
+                    "index": 238,
+                    "value": 66724
+                },
+                {
+                    "index": 239,
+                    "value": 29637
+                }
+            ]
+        },
+        {
+            "id": 25,
+            "sum": 409678,
+            "items": [
+                {
+                    "index": 240,
+                    "value": 44386
+                },
+                {
+                    "index": 241,
+                    "value": 68530
+                },
+                {
+                    "index": 242,
+                    "value": 28137
+                },
+                {
+                    "index": 243,
+                    "value": 66438
+                },
+                {
+                    "index": 244,
+                    "value": 48456
+                },
+                {
+                    "index": 245,
+                    "value": 7368
+                },
+                {
+                    "index": 246,
+                    "value": 45570
+                },
+                {
+                    "index": 247,
+                    "value": 88261
+                },
+                {
+                    "index": 248,
+                    "value": 8347
+                },
+                {
+                    "index": 249,
+                    "value": 4185
+                }
+            ]
+        },
+        {
+            "id": 26,
+            "sum": 537012,
+            "items": [
+                {
+                    "index": 250,
+                    "value": 62794
+                },
+                {
+                    "index": 251,
+                    "value": 30703
+                },
+                {
+                    "index": 252,
+                    "value": 97539
+                },
+                {
+                    "index": 253,
+                    "value": 88042
+                },
+                {
+                    "index": 254,
+                    "value": 20890
+                },
+                {
+                    "index": 255,
+                    "value": 44920
+                },
+                {
+                    "index": 256,
+                    "value": 26504
+                },
+                {
+                    "index": 257,
+                    "value": 73695
+                },
+                {
+                    "index": 258,
+                    "value": 46272
+                },
+                {
+                    "index": 259,
+                    "value": 45653
+                }
+            ]
+        },
+        {
+            "id": 27,
+            "sum": 430081,
+            "items": [
+                {
+                    "index": 260,
+                    "value": 68114
+                },
+                {
+                    "index": 261,
+                    "value": 9674
+                },
+                {
+                    "index": 262,
+                    "value": 18480
+                },
+                {
+                    "index": 263,
+                    "value": 42705
+                },
+                {
+                    "index": 264,
+                    "value": 2774
+                },
+                {
+                    "index": 265,
+                    "value": 92723
+                },
+                {
+                    "index": 266,
+                    "value": 73143
+                },
+                {
+                    "index": 267,
+                    "value": 87838
+                },
+                {
+                    "index": 268,
+                    "value": 29868
+                },
+                {
+                    "index": 269,
+                    "value": 4762
+                }
+            ]
+        },
+        {
+            "id": 28,
+            "sum": 407721,
+            "items": [
+                {
+                    "index": 270,
+                    "value": 59363
+                },
+                {
+                    "index": 271,
+                    "value": 21290
+                },
+                {
+                    "index": 272,
+                    "value": 40459
+                },
+                {
+                    "index": 273,
+                    "value": 14518
+                },
+                {
+                    "index": 274,
+                    "value": 39037
+                },
+                {
+                    "index": 275,
+                    "value": 56371
+                },
+                {
+                    "index": 276,
+                    "value": 90313
+                },
+                {
+                    "index": 277,
+                    "value": 12863
+                },
+                {
+                    "index": 278,
+                    "value": 2948
+                },
+                {
+                    "index": 279,
+                    "value": 70559
+                }
+            ]
+        },
+        {
+            "id": 29,
+            "sum": 409161,
+            "items": [
+                {
+                    "index": 280,
+                    "value": 47208
+                },
+                {
+                    "index": 281,
+                    "value": 17921
+                },
+                {
+                    "index": 282,
+                    "value": 13114
+                },
+                {
+                    "index": 283,
+                    "value": 73431
+                },
+                {
+                    "index": 284,
+                    "value": 18637
+                },
+                {
+                    "index": 285,
+                    "value": 18515
+                },
+                {
+                    "index": 286,
+                    "value": 76092
+                },
+                {
+                    "index": 287,
+                    "value": 44679
+                },
+                {
+                    "index": 288,
+                    "value": 14614
+                },
+                {
+                    "index": 289,
+                    "value": 84950
+                }
+            ]
+        },
+        {
+            "id": 30,
+            "sum": 750855,
+            "items": [
+                {
+                    "index": 290,
+                    "value": 88017
+                },
+                {
+                    "index": 291,
+                    "value": 51100
+                },
+                {
+                    "index": 292,
+                    "value": 97550
+                },
+                {
+                    "index": 293,
+                    "value": 55275
+                },
+                {
+                    "index": 294,
+                    "value": 77085
+                },
+                {
+                    "index": 295,
+                    "value": 61606
+                },
+                {
+                    "index": 296,
+                    "value": 55356
+                },
+                {
+                    "index": 297,
+                    "value": 67520
+                },
+                {
+                    "index": 298,
+                    "value": 98231
+                },
+                {
+                    "index": 299,
+                    "value": 99115
+                }
+            ]
+        },
+        {
+            "id": 31,
+            "sum": 572631,
+            "items": [
+                {
+                    "index": 300,
+                    "value": 96654
+                },
+                {
+                    "index": 301,
+                    "value": 60435
+                },
+                {
+                    "index": 302,
+                    "value": 97160
+                },
+                {
+                    "index": 303,
+                    "value": 27208
+                },
+                {
+                    "index": 304,
+                    "value": 77936
+                },
+                {
+                    "index": 305,
+                    "value": 23155
+                },
+                {
+                    "index": 306,
+                    "value": 19480
+                },
+                {
+                    "index": 307,
+                    "value": 4817
+                },
+                {
+                    "index": 308,
+                    "value": 89415
+                },
+                {
+                    "index": 309,
+                    "value": 76371
+                }
+            ]
+        },
+        {
+            "id": 32,
+            "sum": 482144,
+            "items": [
+                {
+                    "index": 310,
+                    "value": 68130
+                },
+                {
+                    "index": 311,
+                    "value": 77210
+                },
+                {
+                    "index": 312,
+                    "value": 35572
+                },
+                {
+                    "index": 313,
+                    "value": 72425
+                },
+                {
+                    "index": 314,
+                    "value": 64988
+                },
+                {
+                    "index": 315,
+                    "value": 52366
+                },
+                {
+                    "index": 316,
+                    "value": 6152
+                },
+                {
+                    "index": 317,
+                    "value": 42752
+                },
+                {
+                    "index": 318,
+                    "value": 5836
+                },
+                {
+                    "index": 319,
+                    "value": 56713
+                }
+            ]
+        },
+        {
+            "id": 33,
+            "sum": 548568,
+            "items": [
+                {
+                    "index": 320,
+                    "value": 97871
+                },
+                {
+                    "index": 321,
+                    "value": 88397
+                },
+                {
+                    "index": 322,
+                    "value": 3593
+                },
+                {
+                    "index": 323,
+                    "value": 64432
+                },
+                {
+                    "index": 324,
+                    "value": 42162
+                },
+                {
+                    "index": 325,
+                    "value": 53889
+                },
+                {
+                    "index": 326,
+                    "value": 61821
+                },
+                {
+                    "index": 327,
+                    "value": 49046
+                },
+                {
+                    "index": 328,
+                    "value": 13372
+                },
+                {
+                    "index": 329,
+                    "value": 73985
+                }
+            ]
+        },
+        {
+            "id": 34,
+            "sum": 582177,
+            "items": [
+                {
+                    "index": 330,
+                    "value": 96599
+                },
+                {
+                    "index": 331,
+                    "value": 4148
+                },
+                {
+                    "index": 332,
+                    "value": 80772
+                },
+                {
+                    "index": 333,
+                    "value": 94924
+                },
+                {
+                    "index": 334,
+                    "value": 13844
+                },
+                {
+                    "index": 335,
+                    "value": 32396
+                },
+                {
+                    "index": 336,
+                    "value": 82118
+                },
+                {
+                    "index": 337,
+                    "value": 93270
+                },
+                {
+                    "index": 338,
+                    "value": 5332
+                },
+                {
+                    "index": 339,
+                    "value": 78774
+                }
+            ]
+        },
+        {
+            "id": 35,
+            "sum": 676951,
+            "items": [
+                {
+                    "index": 340,
+                    "value": 97918
+                },
+                {
+                    "index": 341,
+                    "value": 63633
+                },
+                {
+                    "index": 342,
+                    "value": 63814
+                },
+                {
+                    "index": 343,
+                    "value": 53532
+                },
+                {
+                    "index": 344,
+                    "value": 34811
+                },
+                {
+                    "index": 345,
+                    "value": 63741
+                },
+                {
+                    "index": 346,
+                    "value": 84471
+                },
+                {
+                    "index": 347,
+                    "value": 67570
+                },
+                {
+                    "index": 348,
+                    "value": 75736
+                },
+                {
+                    "index": 349,
+                    "value": 71725
+                }
+            ]
+        },
+        {
+            "id": 36,
+            "sum": 645893,
+            "items": [
+                {
+                    "index": 350,
+                    "value": 70166
+                },
+                {
+                    "index": 351,
+                    "value": 79578
+                },
+                {
+                    "index": 352,
+                    "value": 77367
+                },
+                {
+                    "index": 353,
+                    "value": 78603
+                },
+                {
+                    "index": 354,
+                    "value": 99751
+                },
+                {
+                    "index": 355,
+                    "value": 20399
+                },
+                {
+                    "index": 356,
+                    "value": 93631
+                },
+                {
+                    "index": 357,
+                    "value": 86972
+                },
+                {
+                    "index": 358,
+                    "value": 24548
+                },
+                {
+                    "index": 359,
+                    "value": 14878
+                }
+            ]
+        },
+        {
+            "id": 37,
+            "sum": 502888,
+            "items": [
+                {
+                    "index": 360,
+                    "value": 58747
+                },
+                {
+                    "index": 361,
+                    "value": 58925
+                },
+                {
+                    "index": 362,
+                    "value": 32740
+                },
+                {
+                    "index": 363,
+                    "value": 22344
+                },
+                {
+                    "index": 364,
+                    "value": 57777
+                },
+                {
+                    "index": 365,
+                    "value": 54191
+                },
+                {
+                    "index": 366,
+                    "value": 82665
+                },
+                {
+                    "index": 367,
+                    "value": 16657
+                },
+                {
+                    "index": 368,
+                    "value": 83175
+                },
+                {
+                    "index": 369,
+                    "value": 35667
+                }
+            ]
+        },
+        {
+            "id": 38,
+            "sum": 432646,
+            "items": [
+                {
+                    "index": 370,
+                    "value": 69447
+                },
+                {
+                    "index": 371,
+                    "value": 15757
+                },
+                {
+                    "index": 372,
+                    "value": 66952
+                },
+                {
+                    "index": 373,
+                    "value": 822
+                },
+                {
+                    "index": 374,
+                    "value": 24849
+                },
+                {
+                    "index": 375,
+                    "value": 35706
+                },
+                {
+                    "index": 376,
+                    "value": 75714
+                },
+                {
+                    "index": 377,
+                    "value": 18054
+                },
+                {
+                    "index": 378,
+                    "value": 70084
+                },
+                {
+                    "index": 379,
+                    "value": 55261
+                }
+            ]
+        },
+        {
+            "id": 39,
+            "sum": 310569,
+            "items": [
+                {
+                    "index": 380,
+                    "value": 94412
+                },
+                {
+                    "index": 381,
+                    "value": 10099
+                },
+                {
+                    "index": 382,
+                    "value": 67929
+                },
+                {
+                    "index": 383,
+                    "value": 7468
+                },
+                {
+                    "index": 384,
+                    "value": 7375
+                },
+                {
+                    "index": 385,
+                    "value": 15862
+                },
+                {
+                    "index": 386,
+                    "value": 24393
+                },
+                {
+                    "index": 387,
+                    "value": 557
+                },
+                {
+                    "index": 388,
+                    "value": 73236
+                },
+                {
+                    "index": 389,
+                    "value": 9238
+                }
+            ]
+        },
+        {
+            "id": 40,
+            "sum": 371250,
+            "items": [
+                {
+                    "index": 390,
+                    "value": 98884
+                },
+                {
+                    "index": 391,
+                    "value": 83886
+                },
+                {
+                    "index": 392,
+                    "value": 2648
+                },
+                {
+                    "index": 393,
+                    "value": 6900
+                },
+                {
+                    "index": 394,
+                    "value": 9437
+                },
+                {
+                    "index": 395,
+                    "value": 24141
+                },
+                {
+                    "index": 396,
+                    "value": 60519
+                },
+                {
+                    "index": 397,
+                    "value": 50215
+                },
+                {
+                    "index": 398,
+                    "value": 12360
+                },
+                {
+                    "index": 399,
+                    "value": 22260
+                }
+            ]
+        },
+        {
+            "id": 41,
+            "sum": 448018,
+            "items": [
+                {
+                    "index": 400,
+                    "value": 76188
+                },
+                {
+                    "index": 401,
+                    "value": 40743
+                },
+                {
+                    "index": 402,
+                    "value": 6689
+                },
+                {
+                    "index": 403,
+                    "value": 59114
+                },
+                {
+                    "index": 404,
+                    "value": 11269
+                },
+                {
+                    "index": 405,
+                    "value": 60756
+                },
+                {
+                    "index": 406,
+                    "value": 30796
+                },
+                {
+                    "index": 407,
+                    "value": 59626
+                },
+                {
+                    "index": 408,
+                    "value": 6880
+                },
+                {
+                    "index": 409,
+                    "value": 95957
+                }
+            ]
+        },
+        {
+            "id": 42,
+            "sum": 664354,
+            "items": [
+                {
+                    "index": 410,
+                    "value": 99540
+                },
+                {
+                    "index": 411,
+                    "value": 98692
+                },
+                {
+                    "index": 412,
+                    "value": 61868
+                },
+                {
+                    "index": 413,
+                    "value": 74713
+                },
+                {
+                    "index": 414,
+                    "value": 98765
+                },
+                {
+                    "index": 415,
+                    "value": 66614
+                },
+                {
+                    "index": 416,
+                    "value": 26511
+                },
+                {
+                    "index": 417,
+                    "value": 21852
+                },
+                {
+                    "index": 418,
+                    "value": 43071
+                },
+                {
+                    "index": 419,
+                    "value": 72728
+                }
+            ]
+        },
+        {
+            "id": 43,
+            "sum": 550209,
+            "items": [
+                {
+                    "index": 420,
+                    "value": 27460
+                },
+                {
+                    "index": 421,
+                    "value": 42453
+                },
+                {
+                    "index": 422,
+                    "value": 50093
+                },
+                {
+                    "index": 423,
+                    "value": 81806
+                },
+                {
+                    "index": 424,
+                    "value": 67199
+                },
+                {
+                    "index": 425,
+                    "value": 46344
+                },
+                {
+                    "index": 426,
+                    "value": 40620
+                },
+                {
+                    "index": 427,
+                    "value": 73320
+                },
+                {
+                    "index": 428,
+                    "value": 21136
+                },
+                {
+                    "index": 429,
+                    "value": 99778
+                }
+            ]
+        },
+        {
+            "id": 44,
+            "sum": 488584,
+            "items": [
+                {
+                    "index": 430,
+                    "value": 69058
+                },
+                {
+                    "index": 431,
+                    "value": 76153
+                },
+                {
+                    "index": 432,
+                    "value": 60944
+                },
+                {
+                    "index": 433,
+                    "value": 66483
+                },
+                {
+                    "index": 434,
+                    "value": 74485
+                },
+                {
+                    "index": 435,
+                    "value": 3627
+                },
+                {
+                    "index": 436,
+                    "value": 53501
+                },
+                {
+                    "index": 437,
+                    "value": 2169
+                },
+                {
+                    "index": 438,
+                    "value": 15371
+                },
+                {
+                    "index": 439,
+                    "value": 66793
+                }
+            ]
+        },
+        {
+            "id": 45,
+            "sum": 577669,
+            "items": [
+                {
+                    "index": 440,
+                    "value": 62269
+                },
+                {
+                    "index": 441,
+                    "value": 87359
+                },
+                {
+                    "index": 442,
+                    "value": 42337
+                },
+                {
+                    "index": 443,
+                    "value": 12631
+                },
+                {
+                    "index": 444,
+                    "value": 70960
+                },
+                {
+                    "index": 445,
+                    "value": 45438
+                },
+                {
+                    "index": 446,
+                    "value": 84484
+                },
+                {
+                    "index": 447,
+                    "value": 6125
+                },
+                {
+                    "index": 448,
+                    "value": 87970
+                },
+                {
+                    "index": 449,
+                    "value": 78096
+                }
+            ]
+        },
+        {
+            "id": 46,
+            "sum": 500759,
+            "items": [
+                {
+                    "index": 450,
+                    "value": 47762
+                },
+                {
+                    "index": 451,
+                    "value": 90752
+                },
+                {
+                    "index": 452,
+                    "value": 47939
+                },
+                {
+                    "index": 453,
+                    "value": 23946
+                },
+                {
+                    "index": 454,
+                    "value": 46635
+                },
+                {
+                    "index": 455,
+                    "value": 5370
+                },
+                {
+                    "index": 456,
+                    "value": 35185
+                },
+                {
+                    "index": 457,
+                    "value": 69849
+                },
+                {
+                    "index": 458,
+                    "value": 36788
+                },
+                {
+                    "index": 459,
+                    "value": 96533
+                }
+            ]
+        },
+        {
+            "id": 47,
+            "sum": 366392,
+            "items": [
+                {
+                    "index": 460,
+                    "value": 11203
+                },
+                {
+                    "index": 461,
+                    "value": 7984
+                },
+                {
+                    "index": 462,
+                    "value": 84210
+                },
+                {
+                    "index": 463,
+                    "value": 21251
+                },
+                {
+                    "index": 464,
+                    "value": 60953
+                },
+                {
+                    "index": 465,
+                    "value": 52041
+                },
+                {
+                    "index": 466,
+                    "value": 6056
+                },
+                {
+                    "index": 467,
+                    "value": 93306
+                },
+                {
+                    "index": 468,
+                    "value": 18071
+                },
+                {
+                    "index": 469,
+                    "value": 11317
+                }
+            ]
+        },
+        {
+            "id": 48,
+            "sum": 508240,
+            "items": [
+                {
+                    "index": 470,
+                    "value": 936
+                },
+                {
+                    "index": 471,
+                    "value": 57841
+                },
+                {
+                    "index": 472,
+                    "value": 62030
+                },
+                {
+                    "index": 473,
+                    "value": 33051
+                },
+                {
+                    "index": 474,
+                    "value": 58880
+                },
+                {
+                    "index": 475,
+                    "value": 54035
+                },
+                {
+                    "index": 476,
+                    "value": 45962
+                },
+                {
+                    "index": 477,
+                    "value": 77848
+                },
+                {
+                    "index": 478,
+                    "value": 53434
+                },
+                {
+                    "index": 479,
+                    "value": 64223
+                }
+            ]
+        },
+        {
+            "id": 49,
+            "sum": 401745,
+            "items": [
+                {
+                    "index": 480,
+                    "value": 37305
+                },
+                {
+                    "index": 481,
+                    "value": 12026
+                },
+                {
+                    "index": 482,
+                    "value": 30632
+                },
+                {
+                    "index": 483,
+                    "value": 14989
+                },
+                {
+                    "index": 484,
+                    "value": 80222
+                },
+                {
+                    "index": 485,
+                    "value": 22862
+                },
+                {
+                    "index": 486,
+                    "value": 45542
+                },
+                {
+                    "index": 487,
+                    "value": 52058
+                },
+                {
+                    "index": 488,
+                    "value": 65140
+                },
+                {
+                    "index": 489,
+                    "value": 40969
+                }
+            ]
+        },
+        {
+            "id": 50,
+            "sum": 742912,
+            "items": [
+                {
+                    "index": 490,
+                    "value": 94507
+                },
+                {
+                    "index": 491,
+                    "value": 67633
+                },
+                {
+                    "index": 492,
+                    "value": 82439
+                },
+                {
+                    "index": 493,
+                    "value": 89595
+                },
+                {
+                    "index": 494,
+                    "value": 85952
+                },
+                {
+                    "index": 495,
+                    "value": 59918
+                },
+                {
+                    "index": 496,
+                    "value": 60510
+                },
+                {
+                    "index": 497,
+                    "value": 32886
+                },
+                {
+                    "index": 498,
+                    "value": 91445
+                },
+                {
+                    "index": 499,
+                    "value": 78027
+                }
+            ]
+        },
+        {
+            "id": 51,
+            "sum": 697625,
+            "items": [
+                {
+                    "index": 500,
+                    "value": 69997
+                },
+                {
+                    "index": 501,
+                    "value": 69105
+                },
+                {
+                    "index": 502,
+                    "value": 99907
+                },
+                {
+                    "index": 503,
+                    "value": 85644
+                },
+                {
+                    "index": 504,
+                    "value": 96131
+                },
+                {
+                    "index": 505,
+                    "value": 44943
+                },
+                {
+                    "index": 506,
+                    "value": 33026
+                },
+                {
+                    "index": 507,
+                    "value": 82013
+                },
+                {
+                    "index": 508,
+                    "value": 56982
+                },
+                {
+                    "index": 509,
+                    "value": 59877
+                }
+            ]
+        },
+        {
+            "id": 52,
+            "sum": 385412,
+            "items": [
+                {
+                    "index": 510,
+                    "value": 35547
+                },
+                {
+                    "index": 511,
+                    "value": 51999
+                },
+                {
+                    "index": 512,
+                    "value": 16427
+                },
+                {
+                    "index": 513,
+                    "value": 12663
+                },
+                {
+                    "index": 514,
+                    "value": 1571
+                },
+                {
+                    "index": 515,
+                    "value": 98156
+                },
+                {
+                    "index": 516,
+                    "value": 9736
+                },
+                {
+                    "index": 517,
+                    "value": 33680
+                },
+                {
+                    "index": 518,
+                    "value": 54290
+                },
+                {
+                    "index": 519,
+                    "value": 71343
+                }
+            ]
+        },
+        {
+            "id": 53,
+            "sum": 493355,
+            "items": [
+                {
+                    "index": 520,
+                    "value": 16099
+                },
+                {
+                    "index": 521,
+                    "value": 47783
+                },
+                {
+                    "index": 522,
+                    "value": 70681
+                },
+                {
+                    "index": 523,
+                    "value": 8659
+                },
+                {
+                    "index": 524,
+                    "value": 52102
+                },
+                {
+                    "index": 525,
+                    "value": 50697
+                },
+                {
+                    "index": 526,
+                    "value": 72588
+                },
+                {
+                    "index": 527,
+                    "value": 50865
+                },
+                {
+                    "index": 528,
+                    "value": 31977
+                },
+                {
+                    "index": 529,
+                    "value": 91904
+                }
+            ]
+        },
+        {
+            "id": 54,
+            "sum": 494773,
+            "items": [
+                {
+                    "index": 530,
+                    "value": 75654
+                },
+                {
+                    "index": 531,
+                    "value": 73157
+                },
+                {
+                    "index": 532,
+                    "value": 27846
+                },
+                {
+                    "index": 533,
+                    "value": 4005
+                },
+                {
+                    "index": 534,
+                    "value": 23100
+                },
+                {
+                    "index": 535,
+                    "value": 27707
+                },
+                {
+                    "index": 536,
+                    "value": 72709
+                },
+                {
+                    "index": 537,
+                    "value": 75993
+                },
+                {
+                    "index": 538,
+                    "value": 86851
+                },
+                {
+                    "index": 539,
+                    "value": 27751
+                }
+            ]
+        },
+        {
+            "id": 55,
+            "sum": 464002,
+            "items": [
+                {
+                    "index": 540,
+                    "value": 64051
+                },
+                {
+                    "index": 541,
+                    "value": 26578
+                },
+                {
+                    "index": 542,
+                    "value": 47480
+                },
+                {
+                    "index": 543,
+                    "value": 19601
+                },
+                {
+                    "index": 544,
+                    "value": 12903
+                },
+                {
+                    "index": 545,
+                    "value": 93788
+                },
+                {
+                    "index": 546,
+                    "value": 80922
+                },
+                {
+                    "index": 547,
+                    "value": 13120
+                },
+                {
+                    "index": 548,
+                    "value": 70835
+                },
+                {
+                    "index": 549,
+                    "value": 34724
+                }
+            ]
+        },
+        {
+            "id": 56,
+            "sum": 660246,
+            "items": [
+                {
+                    "index": 550,
+                    "value": 47670
+                },
+                {
+                    "index": 551,
+                    "value": 27921
+                },
+                {
+                    "index": 552,
+                    "value": 99232
+                },
+                {
+                    "index": 553,
+                    "value": 84382
+                },
+                {
+                    "index": 554,
+                    "value": 66949
+                },
+                {
+                    "index": 555,
+                    "value": 78529
+                },
+                {
+                    "index": 556,
+                    "value": 22962
+                },
+                {
+                    "index": 557,
+                    "value": 81159
+                },
+                {
+                    "index": 558,
+                    "value": 90846
+                },
+                {
+                    "index": 559,
+                    "value": 60596
+                }
+            ]
+        },
+        {
+            "id": 57,
+            "sum": 687181,
+            "items": [
+                {
+                    "index": 560,
+                    "value": 18310
+                },
+                {
+                    "index": 561,
+                    "value": 83564
+                },
+                {
+                    "index": 562,
+                    "value": 84806
+                },
+                {
+                    "index": 563,
+                    "value": 97096
+                },
+                {
+                    "index": 564,
+                    "value": 62241
+                },
+                {
+                    "index": 565,
+                    "value": 98330
+                },
+                {
+                    "index": 566,
+                    "value": 42304
+                },
+                {
+                    "index": 567,
+                    "value": 66093
+                },
+                {
+                    "index": 568,
+                    "value": 63079
+                },
+                {
+                    "index": 569,
+                    "value": 71358
+                }
+            ]
+        },
+        {
+            "id": 58,
+            "sum": 495153,
+            "items": [
+                {
+                    "index": 570,
+                    "value": 8290
+                },
+                {
+                    "index": 571,
+                    "value": 93138
+                },
+                {
+                    "index": 572,
+                    "value": 81356
+                },
+                {
+                    "index": 573,
+                    "value": 15549
+                },
+                {
+                    "index": 574,
+                    "value": 64094
+                },
+                {
+                    "index": 575,
+                    "value": 31778
+                },
+                {
+                    "index": 576,
+                    "value": 71012
+                },
+                {
+                    "index": 577,
+                    "value": 31520
+                },
+                {
+                    "index": 578,
+                    "value": 29704
+                },
+                {
+                    "index": 579,
+                    "value": 68712
+                }
+            ]
+        },
+        {
+            "id": 59,
+            "sum": 447674,
+            "items": [
+                {
+                    "index": 580,
+                    "value": 14042
+                },
+                {
+                    "index": 581,
+                    "value": 26889
+                },
+                {
+                    "index": 582,
+                    "value": 65521
+                },
+                {
+                    "index": 583,
+                    "value": 4263
+                },
+                {
+                    "index": 584,
+                    "value": 72415
+                },
+                {
+                    "index": 585,
+                    "value": 32355
+                },
+                {
+                    "index": 586,
+                    "value": 96077
+                },
+                {
+                    "index": 587,
+                    "value": 18843
+                },
+                {
+                    "index": 588,
+                    "value": 21860
+                },
+                {
+                    "index": 589,
+                    "value": 95409
+                }
+            ]
+        },
+        {
+            "id": 60,
+            "sum": 570426,
+            "items": [
+                {
+                    "index": 590,
+                    "value": 89863
+                },
+                {
+                    "index": 591,
+                    "value": 66081
+                },
+                {
+                    "index": 592,
+                    "value": 54677
+                },
+                {
+                    "index": 593,
+                    "value": 40347
+                },
+                {
+                    "index": 594,
+                    "value": 16539
+                },
+                {
+                    "index": 595,
+                    "value": 21633
+                },
+                {
+                    "index": 596,
+                    "value": 99505
+                },
+                {
+                    "index": 597,
+                    "value": 87725
+                },
+                {
+                    "index": 598,
+                    "value": 23787
+                },
+                {
+                    "index": 599,
+                    "value": 70269
+                }
+            ]
+        },
+        {
+            "id": 61,
+            "sum": 513819,
+            "items": [
+                {
+                    "index": 600,
+                    "value": 21771
+                },
+                {
+                    "index": 601,
+                    "value": 66905
+                },
+                {
+                    "index": 602,
+                    "value": 17952
+                },
+                {
+                    "index": 603,
+                    "value": 46690
+                },
+                {
+                    "index": 604,
+                    "value": 40711
+                },
+                {
+                    "index": 605,
+                    "value": 13310
+                },
+                {
+                    "index": 606,
+                    "value": 71758
+                },
+                {
+                    "index": 607,
+                    "value": 63466
+                },
+                {
+                    "index": 608,
+                    "value": 75641
+                },
+                {
+                    "index": 609,
+                    "value": 95615
+                }
+            ]
+        },
+        {
+            "id": 62,
+            "sum": 500777,
+            "items": [
+                {
+                    "index": 610,
+                    "value": 935
+                },
+                {
+                    "index": 611,
+                    "value": 73775
+                },
+                {
+                    "index": 612,
+                    "value": 31067
+                },
+                {
+                    "index": 613,
+                    "value": 70720
+                },
+                {
+                    "index": 614,
+                    "value": 95083
+                },
+                {
+                    "index": 615,
+                    "value": 96224
+                },
+                {
+                    "index": 616,
+                    "value": 32489
+                },
+                {
+                    "index": 617,
+                    "value": 11502
+                },
+                {
+                    "index": 618,
+                    "value": 56632
+                },
+                {
+                    "index": 619,
+                    "value": 32350
+                }
+            ]
+        },
+        {
+            "id": 63,
+            "sum": 425957,
+            "items": [
+                {
+                    "index": 620,
+                    "value": 63356
+                },
+                {
+                    "index": 621,
+                    "value": 50395
+                },
+                {
+                    "index": 622,
+                    "value": 5811
+                },
+                {
+                    "index": 623,
+                    "value": 58743
+                },
+                {
+                    "index": 624,
+                    "value": 4022
+                },
+                {
+                    "index": 625,
+                    "value": 55049
+                },
+                {
+                    "index": 626,
+                    "value": 19478
+                },
+                {
+                    "index": 627,
+                    "value": 69300
+                },
+                {
+                    "index": 628,
+                    "value": 78888
+                },
+                {
+                    "index": 629,
+                    "value": 20915
+                }
+            ]
+        },
+        {
+            "id": 64,
+            "sum": 479313,
+            "items": [
+                {
+                    "index": 630,
+                    "value": 10450
+                },
+                {
+                    "index": 631,
+                    "value": 77178
+                },
+                {
+                    "index": 632,
+                    "value": 31710
+                },
+                {
+                    "index": 633,
+                    "value": 26192
+                },
+                {
+                    "index": 634,
+                    "value": 87317
+                },
+                {
+                    "index": 635,
+                    "value": 72382
+                },
+                {
+                    "index": 636,
+                    "value": 19301
+                },
+                {
+                    "index": 637,
+                    "value": 89585
+                },
+                {
+                    "index": 638,
+                    "value": 45818
+                },
+                {
+                    "index": 639,
+                    "value": 19380
+                }
+            ]
+        },
+        {
+            "id": 65,
+            "sum": 458981,
+            "items": [
+                {
+                    "index": 640,
+                    "value": 64695
+                },
+                {
+                    "index": 641,
+                    "value": 77902
+                },
+                {
+                    "index": 642,
+                    "value": 40319
+                },
+                {
+                    "index": 643,
+                    "value": 75753
+                },
+                {
+                    "index": 644,
+                    "value": 7728
+                },
+                {
+                    "index": 645,
+                    "value": 63147
+                },
+                {
+                    "index": 646,
+                    "value": 25503
+                },
+                {
+                    "index": 647,
+                    "value": 46503
+                },
+                {
+                    "index": 648,
+                    "value": 13053
+                },
+                {
+                    "index": 649,
+                    "value": 44378
+                }
+            ]
+        },
+        {
+            "id": 66,
+            "sum": 305660,
+            "items": [
+                {
+                    "index": 650,
+                    "value": 20091
+                },
+                {
+                    "index": 651,
+                    "value": 23473
+                },
+                {
+                    "index": 652,
+                    "value": 7582
+                },
+                {
+                    "index": 653,
+                    "value": 71487
+                },
+                {
+                    "index": 654,
+                    "value": 21865
+                },
+                {
+                    "index": 655,
+                    "value": 6073
+                },
+                {
+                    "index": 656,
+                    "value": 42533
+                },
+                {
+                    "index": 657,
+                    "value": 12428
+                },
+                {
+                    "index": 658,
+                    "value": 50488
+                },
+                {
+                    "index": 659,
+                    "value": 49640
+                }
+            ]
+        },
+        {
+            "id": 67,
+            "sum": 379637,
+            "items": [
+                {
+                    "index": 660,
+                    "value": 60296
+                },
+                {
+                    "index": 661,
+                    "value": 65823
+                },
+                {
+                    "index": 662,
+                    "value": 35083
+                },
+                {
+                    "index": 663,
+                    "value": 41155
+                },
+                {
+                    "index": 664,
+                    "value": 50800
+                },
+                {
+                    "index": 665,
+                    "value": 32585
+                },
+                {
+                    "index": 666,
+                    "value": 44307
+                },
+                {
+                    "index": 667,
+                    "value": 30046
+                },
+                {
+                    "index": 668,
+                    "value": 16503
+                },
+                {
+                    "index": 669,
+                    "value": 3039
+                }
+            ]
+        },
+        {
+            "id": 68,
+            "sum": 557874,
+            "items": [
+                {
+                    "index": 670,
+                    "value": 48935
+                },
+                {
+                    "index": 671,
+                    "value": 51070
+                },
+                {
+                    "index": 672,
+                    "value": 56629
+                },
+                {
+                    "index": 673,
+                    "value": 1869
+                },
+                {
+                    "index": 674,
+                    "value": 88502
+                },
+                {
+                    "index": 675,
+                    "value": 78131
+                },
+                {
+                    "index": 676,
+                    "value": 54934
+                },
+                {
+                    "index": 677,
+                    "value": 89244
+                },
+                {
+                    "index": 678,
+                    "value": 54631
+                },
+                {
+                    "index": 679,
+                    "value": 33929
+                }
+            ]
+        },
+        {
+            "id": 69,
+            "sum": 430535,
+            "items": [
+                {
+                    "index": 680,
+                    "value": 66184
+                },
+                {
+                    "index": 681,
+                    "value": 86788
+                },
+                {
+                    "index": 682,
+                    "value": 8890
+                },
+                {
+                    "index": 683,
+                    "value": 28447
+                },
+                {
+                    "index": 684,
+                    "value": 6144
+                },
+                {
+                    "index": 685,
+                    "value": 27841
+                },
+                {
+                    "index": 686,
+                    "value": 45852
+                },
+                {
+                    "index": 687,
+                    "value": 91793
+                },
+                {
+                    "index": 688,
+                    "value": 14328
+                },
+                {
+                    "index": 689,
+                    "value": 54268
+                }
+            ]
+        },
+        {
+            "id": 70,
+            "sum": 611897,
+            "items": [
+                {
+                    "index": 690,
+                    "value": 70534
+                },
+                {
+                    "index": 691,
+                    "value": 81800
+                },
+                {
+                    "index": 692,
+                    "value": 85530
+                },
+                {
+                    "index": 693,
+                    "value": 24983
+                },
+                {
+                    "index": 694,
+                    "value": 8568
+                },
+                {
+                    "index": 695,
+                    "value": 96917
+                },
+                {
+                    "index": 696,
+                    "value": 93981
+                },
+                {
+                    "index": 697,
+                    "value": 71015
+                },
+                {
+                    "index": 698,
+                    "value": 29795
+                },
+                {
+                    "index": 699,
+                    "value": 48774
+                }
+            ]
+        },
+        {
+            "id": 71,
+            "sum": 484664,
+            "items": [
+                {
+                    "index": 700,
+                    "value": 81136
+                },
+                {
+                    "index": 701,
+                    "value": 80496
+                },
+                {
+                    "index": 702,
+                    "value": 94105
+                },
+                {
+                    "index": 703,
+                    "value": 83666
+                },
+                {
+                    "index": 704,
+                    "value": 15196
+                },
+                {
+                    "index": 705,
+                    "value": 8198
+                },
+                {
+                    "index": 706,
+                    "value": 55305
+                },
+                {
+                    "index": 707,
+                    "value": 27982
+                },
+                {
+                    "index": 708,
+                    "value": 19455
+                },
+                {
+                    "index": 709,
+                    "value": 19125
+                }
+            ]
+        },
+        {
+            "id": 72,
+            "sum": 446154,
+            "items": [
+                {
+                    "index": 710,
+                    "value": 80456
+                },
+                {
+                    "index": 711,
+                    "value": 5141
+                },
+                {
+                    "index": 712,
+                    "value": 85764
+                },
+                {
+                    "index": 713,
+                    "value": 58431
+                },
+                {
+                    "index": 714,
+                    "value": 73835
+                },
+                {
+                    "index": 715,
+                    "value": 8326
+                },
+                {
+                    "index": 716,
+                    "value": 44854
+                },
+                {
+                    "index": 717,
+                    "value": 85588
+                },
+                {
+                    "index": 718,
+                    "value": 2849
+                },
+                {
+                    "index": 719,
+                    "value": 910
+                }
+            ]
+        },
+        {
+            "id": 73,
+            "sum": 582938,
+            "items": [
+                {
+                    "index": 720,
+                    "value": 73890
+                },
+                {
+                    "index": 721,
+                    "value": 9662
+                },
+                {
+                    "index": 722,
+                    "value": 94922
+                },
+                {
+                    "index": 723,
+                    "value": 33252
+                },
+                {
+                    "index": 724,
+                    "value": 98359
+                },
+                {
+                    "index": 725,
+                    "value": 63820
+                },
+                {
+                    "index": 726,
+                    "value": 84239
+                },
+                {
+                    "index": 727,
+                    "value": 50370
+                },
+                {
+                    "index": 728,
+                    "value": 35205
+                },
+                {
+                    "index": 729,
+                    "value": 39219
+                }
+            ]
+        },
+        {
+            "id": 74,
+            "sum": 592132,
+            "items": [
+                {
+                    "index": 730,
+                    "value": 43769
+                },
+                {
+                    "index": 731,
+                    "value": 22589
+                },
+                {
+                    "index": 732,
+                    "value": 62812
+                },
+                {
+                    "index": 733,
+                    "value": 81769
+                },
+                {
+                    "index": 734,
+                    "value": 92943
+                },
+                {
+                    "index": 735,
+                    "value": 80783
+                },
+                {
+                    "index": 736,
+                    "value": 91774
+                },
+                {
+                    "index": 737,
+                    "value": 37220
+                },
+                {
+                    "index": 738,
+                    "value": 22975
+                },
+                {
+                    "index": 739,
+                    "value": 55498
+                }
+            ]
+        },
+        {
+            "id": 75,
+            "sum": 662594,
+            "items": [
+                {
+                    "index": 740,
+                    "value": 58137
+                },
+                {
+                    "index": 741,
+                    "value": 89022
+                },
+                {
+                    "index": 742,
+                    "value": 86049
+                },
+                {
+                    "index": 743,
+                    "value": 42231
+                },
+                {
+                    "index": 744,
+                    "value": 75184
+                },
+                {
+                    "index": 745,
+                    "value": 70464
+                },
+                {
+                    "index": 746,
+                    "value": 49894
+                },
+                {
+                    "index": 747,
+                    "value": 81403
+                },
+                {
+                    "index": 748,
+                    "value": 28303
+                },
+                {
+                    "index": 749,
+                    "value": 81907
+                }
+            ]
+        },
+        {
+            "id": 76,
+            "sum": 483328,
+            "items": [
+                {
+                    "index": 750,
+                    "value": 48263
+                },
+                {
+                    "index": 751,
+                    "value": 19394
+                },
+                {
+                    "index": 752,
+                    "value": 17717
+                },
+                {
+                    "index": 753,
+                    "value": 53867
+                },
+                {
+                    "index": 754,
+                    "value": 79876
+                },
+                {
+                    "index": 755,
+                    "value": 33019
+                },
+                {
+                    "index": 756,
+                    "value": 4394
+                },
+                {
+                    "index": 757,
+                    "value": 97388
+                },
+                {
+                    "index": 758,
+                    "value": 77666
+                },
+                {
+                    "index": 759,
+                    "value": 51744
+                }
+            ]
+        },
+        {
+            "id": 77,
+            "sum": 504940,
+            "items": [
+                {
+                    "index": 760,
+                    "value": 73131
+                },
+                {
+                    "index": 761,
+                    "value": 65470
+                },
+                {
+                    "index": 762,
+                    "value": 75989
+                },
+                {
+                    "index": 763,
+                    "value": 20853
+                },
+                {
+                    "index": 764,
+                    "value": 55184
+                },
+                {
+                    "index": 765,
+                    "value": 32491
+                },
+                {
+                    "index": 766,
+                    "value": 25220
+                },
+                {
+                    "index": 767,
+                    "value": 71548
+                },
+                {
+                    "index": 768,
+                    "value": 30268
+                },
+                {
+                    "index": 769,
+                    "value": 54786
+                }
+            ]
+        },
+        {
+            "id": 78,
+            "sum": 486851,
+            "items": [
+                {
+                    "index": 770,
+                    "value": 52444
+                },
+                {
+                    "index": 771,
+                    "value": 99222
+                },
+                {
+                    "index": 772,
+                    "value": 64424
+                },
+                {
+                    "index": 773,
+                    "value": 67873
+                },
+                {
+                    "index": 774,
+                    "value": 31142
+                },
+                {
+                    "index": 775,
+                    "value": 47753
+                },
+                {
+                    "index": 776,
+                    "value": 80561
+                },
+                {
+                    "index": 777,
+                    "value": 8945
+                },
+                {
+                    "index": 778,
+                    "value": 10996
+                },
+                {
+                    "index": 779,
+                    "value": 23491
+                }
+            ]
+        },
+        {
+            "id": 79,
+            "sum": 441902,
+            "items": [
+                {
+                    "index": 780,
+                    "value": 41039
+                },
+                {
+                    "index": 781,
+                    "value": 70060
+                },
+                {
+                    "index": 782,
+                    "value": 16606
+                },
+                {
+                    "index": 783,
+                    "value": 68685
+                },
+                {
+                    "index": 784,
+                    "value": 1581
+                },
+                {
+                    "index": 785,
+                    "value": 2170
+                },
+                {
+                    "index": 786,
+                    "value": 35938
+                },
+                {
+                    "index": 787,
+                    "value": 15293
+                },
+                {
+                    "index": 788,
+                    "value": 95191
+                },
+                {
+                    "index": 789,
+                    "value": 95339
+                }
+            ]
+        },
+        {
+            "id": 80,
+            "sum": 685670,
+            "items": [
+                {
+                    "index": 790,
+                    "value": 95356
+                },
+                {
+                    "index": 791,
+                    "value": 80928
+                },
+                {
+                    "index": 792,
+                    "value": 35369
+                },
+                {
+                    "index": 793,
+                    "value": 45470
+                },
+                {
+                    "index": 794,
+                    "value": 75624
+                },
+                {
+                    "index": 795,
+                    "value": 34918
+                },
+                {
+                    "index": 796,
+                    "value": 69495
+                },
+                {
+                    "index": 797,
+                    "value": 96214
+                },
+                {
+                    "index": 798,
+                    "value": 61864
+                },
+                {
+                    "index": 799,
+                    "value": 90432
+                }
+            ]
+        },
+        {
+            "id": 81,
+            "sum": 584511,
+            "items": [
+                {
+                    "index": 800,
+                    "value": 25779
+                },
+                {
+                    "index": 801,
+                    "value": 96940
+                },
+                {
+                    "index": 802,
+                    "value": 7485
+                },
+                {
+                    "index": 803,
+                    "value": 79188
+                },
+                {
+                    "index": 804,
+                    "value": 60970
+                },
+                {
+                    "index": 805,
+                    "value": 37665
+                },
+                {
+                    "index": 806,
+                    "value": 85999
+                },
+                {
+                    "index": 807,
+                    "value": 57676
+                },
+                {
+                    "index": 808,
+                    "value": 43966
+                },
+                {
+                    "index": 809,
+                    "value": 88843
+                }
+            ]
+        },
+        {
+            "id": 82,
+            "sum": 326461,
+            "items": [
+                {
+                    "index": 810,
+                    "value": 4308
+                },
+                {
+                    "index": 811,
+                    "value": 9426
+                },
+                {
+                    "index": 812,
+                    "value": 63253
+                },
+                {
+                    "index": 813,
+                    "value": 10778
+                },
+                {
+                    "index": 814,
+                    "value": 19519
+                },
+                {
+                    "index": 815,
+                    "value": 11913
+                },
+                {
+                    "index": 816,
+                    "value": 92213
+                },
+                {
+                    "index": 817,
+                    "value": 36638
+                },
+                {
+                    "index": 818,
+                    "value": 62791
+                },
+                {
+                    "index": 819,
+                    "value": 15622
+                }
+            ]
+        },
+        {
+            "id": 83,
+            "sum": 519612,
+            "items": [
+                {
+                    "index": 820,
+                    "value": 33970
+                },
+                {
+                    "index": 821,
+                    "value": 38807
+                },
+                {
+                    "index": 822,
+                    "value": 63622
+                },
+                {
+                    "index": 823,
+                    "value": 74294
+                },
+                {
+                    "index": 824,
+                    "value": 9601
+                },
+                {
+                    "index": 825,
+                    "value": 40004
+                },
+                {
+                    "index": 826,
+                    "value": 29786
+                },
+                {
+                    "index": 827,
+                    "value": 75791
+                },
+                {
+                    "index": 828,
+                    "value": 58306
+                },
+                {
+                    "index": 829,
+                    "value": 95431
+                }
+            ]
+        },
+        {
+            "id": 84,
+            "sum": 440595,
+            "items": [
+                {
+                    "index": 830,
+                    "value": 47509
+                },
+                {
+                    "index": 831,
+                    "value": 67017
+                },
+                {
+                    "index": 832,
+                    "value": 71105
+                },
+                {
+                    "index": 833,
+                    "value": 21465
+                },
+                {
+                    "index": 834,
+                    "value": 52247
+                },
+                {
+                    "index": 835,
+                    "value": 7072
+                },
+                {
+                    "index": 836,
+                    "value": 2919
+                },
+                {
+                    "index": 837,
+                    "value": 58870
+                },
+                {
+                    "index": 838,
+                    "value": 71751
+                },
+                {
+                    "index": 839,
+                    "value": 40640
+                }
+            ]
+        },
+        {
+            "id": 85,
+            "sum": 458721,
+            "items": [
+                {
+                    "index": 840,
+                    "value": 55660
+                },
+                {
+                    "index": 841,
+                    "value": 15493
+                },
+                {
+                    "index": 842,
+                    "value": 56232
+                },
+                {
+                    "index": 843,
+                    "value": 21377
+                },
+                {
+                    "index": 844,
+                    "value": 23862
+                },
+                {
+                    "index": 845,
+                    "value": 35931
+                },
+                {
+                    "index": 846,
+                    "value": 73018
+                },
+                {
+                    "index": 847,
+                    "value": 407
+                },
+                {
+                    "index": 848,
+                    "value": 86021
+                },
+                {
+                    "index": 849,
+                    "value": 90720
+                }
+            ]
+        },
+        {
+            "id": 86,
+            "sum": 397403,
+            "items": [
+                {
+                    "index": 850,
+                    "value": 56469
+                },
+                {
+                    "index": 851,
+                    "value": 20511
+                },
+                {
+                    "index": 852,
+                    "value": 12089
+                },
+                {
+                    "index": 853,
+                    "value": 5818
+                },
+                {
+                    "index": 854,
+                    "value": 49765
+                },
+                {
+                    "index": 855,
+                    "value": 10860
+                },
+                {
+                    "index": 856,
+                    "value": 94964
+                },
+                {
+                    "index": 857,
+                    "value": 64606
+                },
+                {
+                    "index": 858,
+                    "value": 43473
+                },
+                {
+                    "index": 859,
+                    "value": 38848
+                }
+            ]
+        },
+        {
+            "id": 87,
+            "sum": 746557,
+            "items": [
+                {
+                    "index": 860,
+                    "value": 97048
+                },
+                {
+                    "index": 861,
+                    "value": 92271
+                },
+                {
+                    "index": 862,
+                    "value": 99140
+                },
+                {
+                    "index": 863,
+                    "value": 97756
+                },
+                {
+                    "index": 864,
+                    "value": 40622
+                },
+                {
+                    "index": 865,
+                    "value": 39206
+                },
+                {
+                    "index": 866,
+                    "value": 95126
+                },
+                {
+                    "index": 867,
+                    "value": 69439
+                },
+                {
+                    "index": 868,
+                    "value": 38302
+                },
+                {
+                    "index": 869,
+                    "value": 77647
+                }
+            ]
+        },
+        {
+            "id": 88,
+            "sum": 616097,
+            "items": [
+                {
+                    "index": 870,
+                    "value": 47774
+                },
+                {
+                    "index": 871,
+                    "value": 93005
+                },
+                {
+                    "index": 872,
+                    "value": 64856
+                },
+                {
+                    "index": 873,
+                    "value": 51044
+                },
+                {
+                    "index": 874,
+                    "value": 41066
+                },
+                {
+                    "index": 875,
+                    "value": 56044
+                },
+                {
+                    "index": 876,
+                    "value": 4833
+                },
+                {
+                    "index": 877,
+                    "value": 95475
+                },
+                {
+                    "index": 878,
+                    "value": 68514
+                },
+                {
+                    "index": 879,
+                    "value": 93486
+                }
+            ]
+        },
+        {
+            "id": 89,
+            "sum": 611904,
+            "items": [
+                {
+                    "index": 880,
+                    "value": 82425
+                },
+                {
+                    "index": 881,
+                    "value": 39632
+                },
+                {
+                    "index": 882,
+                    "value": 39787
+                },
+                {
+                    "index": 883,
+                    "value": 57944
+                },
+                {
+                    "index": 884,
+                    "value": 17850
+                },
+                {
+                    "index": 885,
+                    "value": 72767
+                },
+                {
+                    "index": 886,
+                    "value": 37736
+                },
+                {
+                    "index": 887,
+                    "value": 93898
+                },
+                {
+                    "index": 888,
+                    "value": 89887
+                },
+                {
+                    "index": 889,
+                    "value": 79978
+                }
+            ]
+        },
+        {
+            "id": 90,
+            "sum": 450291,
+            "items": [
+                {
+                    "index": 890,
+                    "value": 2904
+                },
+                {
+                    "index": 891,
+                    "value": 81698
+                },
+                {
+                    "index": 892,
+                    "value": 49057
+                },
+                {
+                    "index": 893,
+                    "value": 56749
+                },
+                {
+                    "index": 894,
+                    "value": 54601
+                },
+                {
+                    "index": 895,
+                    "value": 2905
+                },
+                {
+                    "index": 896,
+                    "value": 98733
+                },
+                {
+                    "index": 897,
+                    "value": 32408
+                },
+                {
+                    "index": 898,
+                    "value": 47700
+                },
+                {
+                    "index": 899,
+                    "value": 23536
+                }
+            ]
+        },
+        {
+            "id": 91,
+            "sum": 367992,
+            "items": [
+                {
+                    "index": 900,
+                    "value": 47885
+                },
+                {
+                    "index": 901,
+                    "value": 4811
+                },
+                {
+                    "index": 902,
+                    "value": 14174
+                },
+                {
+                    "index": 903,
+                    "value": 62222
+                },
+                {
+                    "index": 904,
+                    "value": 90106
+                },
+                {
+                    "index": 905,
+                    "value": 25628
+                },
+                {
+                    "index": 906,
+                    "value": 88841
+                },
+                {
+                    "index": 907,
+                    "value": 12032
+                },
+                {
+                    "index": 908,
+                    "value": 17651
+                },
+                {
+                    "index": 909,
+                    "value": 4642
+                }
+            ]
+        },
+        {
+            "id": 92,
+            "sum": 463766,
+            "items": [
+                {
+                    "index": 910,
+                    "value": 994
+                },
+                {
+                    "index": 911,
+                    "value": 63595
+                },
+                {
+                    "index": 912,
+                    "value": 18321
+                },
+                {
+                    "index": 913,
+                    "value": 3902
+                },
+                {
+                    "index": 914,
+                    "value": 72386
+                },
+                {
+                    "index": 915,
+                    "value": 18905
+                },
+                {
+                    "index": 916,
+                    "value": 62200
+                },
+                {
+                    "index": 917,
+                    "value": 82096
+                },
+                {
+                    "index": 918,
+                    "value": 74427
+                },
+                {
+                    "index": 919,
+                    "value": 66940
+                }
+            ]
+        },
+        {
+            "id": 93,
+            "sum": 572964,
+            "items": [
+                {
+                    "index": 920,
+                    "value": 24107
+                },
+                {
+                    "index": 921,
+                    "value": 86035
+                },
+                {
+                    "index": 922,
+                    "value": 46052
+                },
+                {
+                    "index": 923,
+                    "value": 61769
+                },
+                {
+                    "index": 924,
+                    "value": 63524
+                },
+                {
+                    "index": 925,
+                    "value": 79957
+                },
+                {
+                    "index": 926,
+                    "value": 46383
+                },
+                {
+                    "index": 927,
+                    "value": 95214
+                },
+                {
+                    "index": 928,
+                    "value": 23858
+                },
+                {
+                    "index": 929,
+                    "value": 46065
+                }
+            ]
+        },
+        {
+            "id": 94,
+            "sum": 579301,
+            "items": [
+                {
+                    "index": 930,
+                    "value": 52407
+                },
+                {
+                    "index": 931,
+                    "value": 95055
+                },
+                {
+                    "index": 932,
+                    "value": 16863
+                },
+                {
+                    "index": 933,
+                    "value": 73225
+                },
+                {
+                    "index": 934,
+                    "value": 92677
+                },
+                {
+                    "index": 935,
+                    "value": 62272
+                },
+                {
+                    "index": 936,
+                    "value": 78300
+                },
+                {
+                    "index": 937,
+                    "value": 3927
+                },
+                {
+                    "index": 938,
+                    "value": 82477
+                },
+                {
+                    "index": 939,
+                    "value": 22098
+                }
+            ]
+        },
+        {
+            "id": 95,
+            "sum": 628635,
+            "items": [
+                {
+                    "index": 940,
+                    "value": 96947
+                },
+                {
+                    "index": 941,
+                    "value": 75484
+                },
+                {
+                    "index": 942,
+                    "value": 66288
+                },
+                {
+                    "index": 943,
+                    "value": 26796
+                },
+                {
+                    "index": 944,
+                    "value": 86227
+                },
+                {
+                    "index": 945,
+                    "value": 89282
+                },
+                {
+                    "index": 946,
+                    "value": 27253
+                },
+                {
+                    "index": 947,
+                    "value": 63215
+                },
+                {
+                    "index": 948,
+                    "value": 67615
+                },
+                {
+                    "index": 949,
+                    "value": 29528
+                }
+            ]
+        },
+        {
+            "id": 96,
+            "sum": 364534,
+            "items": [
+                {
+                    "index": 950,
+                    "value": 78804
+                },
+                {
+                    "index": 951,
+                    "value": 59714
+                },
+                {
+                    "index": 952,
+                    "value": 29543
+                },
+                {
+                    "index": 953,
+                    "value": 52491
+                },
+                {
+                    "index": 954,
+                    "value": 48198
+                },
+                {
+                    "index": 955,
+                    "value": 23607
+                },
+                {
+                    "index": 956,
+                    "value": 42079
+                },
+                {
+                    "index": 957,
+                    "value": 11469
+                },
+                {
+                    "index": 958,
+                    "value": 17854
+                },
+                {
+                    "index": 959,
+                    "value": 775
+                }
+            ]
+        },
+        {
+            "id": 97,
+            "sum": 434966,
+            "items": [
+                {
+                    "index": 960,
+                    "value": 55757
+                },
+                {
+                    "index": 961,
+                    "value": 31275
+                },
+                {
+                    "index": 962,
+                    "value": 30237
+                },
+                {
+                    "index": 963,
+                    "value": 51604
+                },
+                {
+                    "index": 964,
+                    "value": 59344
+                },
+                {
+                    "index": 965,
+                    "value": 49977
+                },
+                {
+                    "index": 966,
+                    "value": 65174
+                },
+                {
+                    "index": 967,
+                    "value": 16112
+                },
+                {
+                    "index": 968,
+                    "value": 46187
+                },
+                {
+                    "index": 969,
+                    "value": 29299
+                }
+            ]
+        },
+        {
+            "id": 98,
+            "sum": 534795,
+            "items": [
+                {
+                    "index": 970,
+                    "value": 71596
+                },
+                {
+                    "index": 971,
+                    "value": 45804
+                },
+                {
+                    "index": 972,
+                    "value": 71909
+                },
+                {
+                    "index": 973,
+                    "value": 74697
+                },
+                {
+                    "index": 974,
+                    "value": 50107
+                },
+                {
+                    "index": 975,
+                    "value": 43313
+                },
+                {
+                    "index": 976,
+                    "value": 73703
+                },
+                {
+                    "index": 977,
+                    "value": 36256
+                },
+                {
+                    "index": 978,
+                    "value": 25725
+                },
+                {
+                    "index": 979,
+                    "value": 41685
+                }
+            ]
+        },
+        {
+            "id": 99,
+            "sum": 565592,
+            "items": [
+                {
+                    "index": 980,
+                    "value": 67516
+                },
+                {
+                    "index": 981,
+                    "value": 61271
+                },
+                {
+                    "index": 982,
+                    "value": 66658
+                },
+                {
+                    "index": 983,
+                    "value": 38338
+                },
+                {
+                    "index": 984,
+                    "value": 61203
+                },
+                {
+                    "index": 985,
+                    "value": 82431
+                },
+                {
+                    "index": 986,
+                    "value": 28617
+                },
+                {
+                    "index": 987,
+                    "value": 11491
+                },
+                {
+                    "index": 988,
+                    "value": 82694
+                },
+                {
+                    "index": 989,
+                    "value": 65373
+                }
+            ]
+        },
+        {
+            "id": 100,
+            "sum": 386724,
+            "items": [
+                {
+                    "index": 990,
+                    "value": 37816
+                },
+                {
+                    "index": 991,
+                    "value": 55136
+                },
+                {
+                    "index": 992,
+                    "value": 11389
+                },
+                {
+                    "index": 993,
+                    "value": 21056
+                },
+                {
+                    "index": 994,
+                    "value": 64921
+                },
+                {
+                    "index": 995,
+                    "value": 22215
+                },
+                {
+                    "index": 996,
+                    "value": 25992
+                },
+                {
+                    "index": 997,
+                    "value": 24562
+                },
+                {
+                    "index": 998,
+                    "value": 37767
+                },
+                {
+                    "index": 999,
+                    "value": 85870
+                }
+            ]
+        }
+    ]
+}
