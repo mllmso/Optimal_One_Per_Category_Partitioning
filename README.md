@@ -70,7 +70,7 @@ Ref.: [Grokipedia](https://grokipedia.com/page/balanced_number_partitioning#one-
 > - **Exact solvers** are practical only for small instances (typically **C, M ≤ 10–20**).
 > - **Heuristics** (e.g., layered LPT) scale well but **do not guarantee optimality** (tight ratio **2 − 1/m**).
 >
-> **Conclusion:** the **verified-optimal solutions** above — up to **C = 100**, **M = 1000**, **discrepancy ≤ 1** — **go beyond the practical limits** of exact solvers and the approximation guarantees of heuristics.
+> **Conclusion:** the **verified-optimal solutions** for the selected instances above — up to **C = 100**, **M = 1000**, **discrepancy ≤ 1** — **go beyond the practical limits** of exact solvers and the approximation guarantees of heuristics.
 
 ## License
 
