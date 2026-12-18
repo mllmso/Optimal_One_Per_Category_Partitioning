@@ -1,7 +1,7 @@
 {
     "metadata": {
         "problem_type": "One-Per-Category Partitioning",
-        "directory": "C100-m10/range_1-100000/date.2026-12-13/uniform/JSON",
+        "directory": "c100-m10/range_1-100000/date.2026-12-13/uniform/JSON",
         "structure": {
             "(OPC) items_per_subset": 100,
             "(M) subsets": 10

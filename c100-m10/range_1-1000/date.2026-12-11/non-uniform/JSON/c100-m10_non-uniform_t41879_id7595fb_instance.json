@@ -5,7 +5,7 @@
     },
     "metadata": {
         "problem_type": "One-Per-Category Partitioning",
-        "directory": "C100-m10/range_1-1000/date.2026-12-11/non-uniform/JSON",
+        "directory": "c100-m10/range_1-1000/date.2026-12-11/non-uniform/JSON",
         "structure": {
             "(C) categories": 100,
             "(M) items_per_category": 10
