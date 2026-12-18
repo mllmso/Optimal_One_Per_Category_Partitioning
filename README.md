@@ -54,14 +54,14 @@ Ref.: [Grokipedia](https://grokipedia.com/page/balanced_number_partitioning#one-
 
 **Selected instances**
 
-|#     | Instance    | C    | M      | Range         | Types                  | Optimal  |
-|------|-------------|------|--------|---------------|------------------------|----------|
-| 1–2  | `c10-m100`  | `10` | `100`  | `[1-10,000]`  |`uniform / non-uniform` |  100% 🟩 |
-| 3–4  | `c10-m1000` | `10` | `1000` | `[1-10,000]`  |`uniform / non-uniform` |  100% 🟩 |
-| 5    | `c100-m10`  | `100`| `10`   | `[1-1,000]`   |`   -    / non-uniform` |  100% 🟩 |
-| 6    | `c100-m10`  | `100`| `10`   | `[1-100,000]` |`uniform /     -      ` |  100% 🟩 |
-| 7–8  | `c20-m50`   | `20` | `50`   | `[1-10,000]`  |`uniform / non-uniform` |  100% 🟩 |
-| 9–10 | `c25-m25`   | `25` | `25`   | `[1-10,000]`  |`uniform / non-uniform` |  100% 🟩 |
+|#      | Instance    | C    | M      | Range         | Types                  | Optimal  |
+|-------|-------------|------|--------|---------------|------------------------|----------|
+| 1–2   | `c10-m100`  | `10` | `100`  | `[1-10,000]`  |`uniform / non-uniform` |  100% 🟩 |
+| 3–4   | `c10-m1000` | `10` | `1000` | `[1-10,000]`  |`uniform / non-uniform` |  100% 🟩 |
+| 5-6   | `c100-m10`  | `100`| `10`   | `[1-1,000]`   |`uniform / non-uniform` |  100% 🟩 |
+| 7     | `c100-m10`  | `100`| `10`   | `[1-100,000]` |`uniform /     -      ` |  100% 🟩 |
+| 8–9   | `c20-m50`   | `20` | `50`   | `[1-10,000]`  |`uniform / non-uniform` |  100% 🟩 |
+| 10–11 | `c25-m25`   | `25` | `25`   | `[1-10,000]`  |`uniform / non-uniform` |  100% 🟩 |
 
 [+Full list](js_validate_opc_solution_expected_output.md)
 
