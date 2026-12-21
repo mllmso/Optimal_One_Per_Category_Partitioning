@@ -40,7 +40,6 @@ Ref.: [Grokipedia](https://grokipedia.com/page/balanced_number_partitioning#one-
 **Legend**
 - **C** = Number of categories (c)
 - **M** = Number of items per category (m)
-- `c{C}-m{M}` = instance name (e.g. `c10-m100` → C=10, M=100)
 
 **Reproducibility**
 - Use `generate_opc_instance.php`
