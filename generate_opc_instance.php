@@ -1,44 +1,43 @@
 <?php
 /**
  * generate_opc_instance.php - Generator for One-Per-Category Partitioning instances
- * PHP 7.4.9+ | Procedural | Outputs unified JSON structure
- * 
- * OVERVIEW:
- * This script generates benchmark instances for the One-Per-Category Partitioning (OPC) problem.
- * Given C categories with M items each, the goal is to select exactly one item per category
- * and partition the C selected items into subsets with balanced sums.
- * 
- * GENERATION:
- * - Each distribution type produces values with different statistical properties
- * - Categories are unsorted by default (set $SORT_CATEGORIES = true to enable rsort)
- * - Same seed + parameters = reproducible output
- * 
- * OUTPUT FORMAT:
+ * PHP 7.4.9+ | Procedural | Outputs unified JSON structure (v6)
+ *
+ * Output format (v6):
  * {
  *   "author": { "id": "...", "orcid": "..." },
  *   "metadata": {
  *     "problem_type": "One-Per-Category Partitioning",
  *     "directory": "...",
- *     "structure": { "categories": C, "items_per_category": M, "total_items": C*M },
- *     "values": { "min": X, "max": Y, "total_sum": Z },
- *     "distribution": { "type": "...", "seed": N, "seed_url": "..." }
+ *     "structure": { "(C) categories": C, "(M) items_per_category": M },
+ *     "distribution": {
+ *       "type": "...",
+ *       "range": [lo, hi],
+ *       "generated": {
+ *         "by": "generate_opc_instance.php",
+ *         "source": null,
+ *         "seed": { "used": true, "value": N, "source": "..." }
+ *       }
+ *     },
+ *     "stats": {
+ *       "values": { "min": X, "max": Y },
+ *       "total":  { "items": C*M, "sum": Z },
+ *       "target": { "floor": F, "ceil": E }
+ *     }
  *   },
  *   "categories": [
- *     { "id": 1, "sum": S, "items": [v1, v2, ...] },
+ *     { "id": 1, "sum": S, "items": [ { "index": 0, "value": v1 }, ... ] },
  *     ...
  *   ]
  * }
- * 
+ *
  * USAGE:
  *   CLI: php generate_opc_instance.php --c=10 --m=100 --max=10000 --seed=42 --type=non-uniform --dir="path/to/JSON"
  *   Web: ?c=10&m=100&max=10000&seed=42&type=non-uniform&dir=path/to/JSON
- *
- * CREDIT:
- * - Script authored by [mllmso] and generated with the assistance of an AI system
  */
 
 // === Configuration ===
-$SORT_CATEGORIES = false;  // Set to true to enable rsort (descending order)
+$SORT_CATEGORIES = false;
 
 // === Parameters ===
 $options = getopt("", array("c:", "m:", "max:", "seed:", "type:", "dir:", "out:"));
@@ -46,7 +45,7 @@ $options = getopt("", array("c:", "m:", "max:", "seed:", "type:", "dir:", "out:"
 $c     = isset($options['c'])   ? (int)$options['c']   : 10;
 $m     = isset($options['m'])   ? (int)$options['m']   : 100;
 $max   = isset($options['max']) ? (int)$options['max'] : 10000;
-$seed  = isset($options['seed']) ? (int)$options['seed'] : 891780555;
+$seed  = isset($options['seed']) ? (int)$options['seed'] : 891780555; // https://www.random.org/integers/?num=1&min=100000000&max=1000000000&col=1&base=10&format=html&rnd=date.2026-03-03
 $type  = isset($options['type']) ? $options['type'] : 'non-uniform';
 $dir   = isset($options['dir']) ? rtrim($options['dir'], '/\\') : '';
 $out   = isset($options['out']) ? $options['out'] : "opc_instance_{$type}.json";
@@ -341,17 +340,30 @@ $generators = array(
 $generator = isset($generators[$type]) ? $generators[$type] : 'gen_uniform';
 $categories = $generator($c, $m, 1, $max, $SORT_CATEGORIES);
 
-// === Build output structure ===
+// === Build output structure (v6) ===
 $all_values = array_merge(...$categories);
 $total_sum = array_sum($all_values);
+$total_items = $c * $m;
 
-// Format categories with id, sum, items
+$targetFloor = intdiv($total_sum, $m);
+$targetCeil  = $targetFloor + (($total_sum % $m) ? 1 : 0);
+
+// Global indices + per-category sums
 $formatted = array();
+$g = 0;
 for ($i = 0; $i < $c; $i++) {
+    $items = array();
+    $csum = 0;
+    foreach ($categories[$i] as $v) {
+        $v = (int)$v;
+        $items[] = array('index' => $g, 'value' => $v);
+        $csum += $v;
+        $g++;
+    }
     $formatted[] = array(
         'id'    => $i + 1,
-        'sum'   => array_sum($categories[$i]),
-        'items' => $categories[$i]
+        'sum'   => $csum,
+        'items' => $items
     );
 }
 
@@ -364,19 +376,36 @@ $output = array(
         'problem_type' => 'One-Per-Category Partitioning',
         'directory'    => $dir,
         'structure'    => array(
-            'categories'          => $c,
-            'items_per_category'  => $m,
-            'total_items'         => $c * $m
-        ),
-        'values' => array(
-            'min'       => min($all_values),
-            'max'       => max($all_values),
-            'total_sum' => $total_sum
+            '(C) categories'         => $c,
+            '(M) items_per_category' => $m
         ),
         'distribution' => array(
-            'type'     => $type,
-            'seed'     => $seed,
-            'seed_url' => 'https://www.random.org/integers/?num=1&min=100000000&max=1000000000&col=1&base=10&format=html&rnd=date.' . date('Y-m-d')
+            'type'  => $type,
+            'range' => array(1, $max),
+            'generated' => array(
+                'by'     => 'generate_opc_instance.php',
+                'source' => null,
+                'seed'   => array(
+                    'used'   => true,
+                    'value'  => $seed,
+                    'source' => 'https://www.random.org/integers/?num=1&min=100000000&max=1000000000&col=1&base=10&format=html&rnd=date.2026-03-03'
+                    // 'source' => 'https://www.random.org/integers/?num=1&min=100000000&max=1000000000&col=1&base=10&format=html&rnd=date.' . date('Y-m-d')
+                )
+            )
+        ),
+        'stats' => array(
+            'values' => array(
+                'min' => min($all_values),
+                'max' => max($all_values)
+            ),
+            'total' => array(
+                'items' => $total_items,
+                'sum'   => $total_sum
+            ),
+            'target' => array(
+                'floor' => $targetFloor,
+                'ceil'  => $targetCeil
+            )
         )
     ),
     'categories' => $formatted
@@ -388,7 +417,9 @@ file_put_contents($out, $json);
 
 echo "<pre>";
 echo "Generated: $out\n";
-echo "  Type: $type, Categories: $c, Items/category: $m\n";
+echo "  Type: $type, C: $c, M: $m\n";
 echo "  Value range: [" . min($all_values) . ", " . max($all_values) . "], Sum: $total_sum\n";
+echo "  Target: floor=$targetFloor, ceil=$targetCeil\n";
 echo "  Seed: $seed, Sorted: " . ($SORT_CATEGORIES ? 'yes' : 'no') . "\n";
+echo "</pre>";
 ?>
