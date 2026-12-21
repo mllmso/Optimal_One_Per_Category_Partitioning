@@ -7,10 +7,9 @@ authors:
   orcid: https://orcid.org/0009-0005-3698-7366
 
 title: Optimal One-Per-Category Partitioning
-version: 2.0.3
+version: 2.0.4
+date-released: 2026-12-21
 type: dataset
 license: CC BY 4.0
 
 url: https://github.com/mllmso/Optimal_One_Per_Category_Partitioning
-
-
