@@ -58,14 +58,12 @@ Ref.: [Grokipedia](https://grokipedia.com/page/balanced_number_partitioning#one-
 
 **Selected instances**
 
-| #     | Instance   | Range        | Types                                | Optimal |
-|-------|------------|--------------|--------------------------------------|---------|
-| 1–6   | `c10-m100` | `[1-10,000]` | `uniform / non-uniform / (+4 others)`| 100% 🟩 |
-| 7–8   | `c10-m1000`| `[1-10,000]` | `uniform / non-uniform`              | 100% 🟩 |
-| 9–10  | `c100-m10` | `[1-1,000]`  | `uniform / non-uniform`              | 100% 🟩 |
-| 11    | `c100-m10` | `[1-100,000]`| `uniform`                            | 100% 🟩 |
-| 12–13 | `c20-m50`  | `[1-10,000]` | `uniform / non-uniform`              | 100% 🟩 |
-| 14–15 | `c25-m25`  | `[1-10,000]` | `uniform / non-uniform`              | 100% 🟩 |
+| #     | Instance    | Range        | Types                                | Optimal |
+|-------|-------------|--------------|--------------------------------------|---------|
+| 1–6   | `c10-m100`  | `[1-10,000]` | `uniform / non-uniform / (+4 others)`| 100% 🟩 |
+| 7–8   | `c10-m1000` | `[1-10,000]` | `uniform / non-uniform`              | 100% 🟩 |
+| 9     | `c100-m10`  | `[1-100,000]`| `uniform`                            | 100% 🟩 |
+| 10    | `c100-m100` | `[1-10,000]` | `uniform`                            | 100% 🟩 |
 
 `+4 others` = `complementary`, `correlated`, `dominant`, `twin_trap` 
 
@@ -73,10 +71,10 @@ Ref.: [Grokipedia](https://grokipedia.com/page/balanced_number_partitioning#one-
 
 > 📜 **OPC — State of the Art (*late* 2026)**
 >
-> - **Exact solvers** are practical only for small instances (typically **C, M ≤ 10–20**).
+> - **Exact solvers** are practical only for small instances (typically **C or M ≤ 10–20**).
 > - **Heuristics** (e.g., layered LPT) scale well but **do not guarantee optimality** (tight ratio **2 − 1/m**).
 >
-> **Conclusion:** the **verified-optimal solutions** for the selected instances above — up to **C = 100**, **M = 1000**, **discrepancy ≤ 1** — **go beyond the practical limits** of exact solvers and the approximation guarantees of heuristics.
+> **Conclusion:** the **verified-optimal solutions** for the selected instances above — up to **C = 100** or **M = 1000**, **discrepancy ≤ 1** — **go beyond the practical limits** of exact solvers and the approximation guarantees of heuristics.
 
 ## License
 

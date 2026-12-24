@@ -14,7 +14,7 @@ We compare the indices / values of the **M subsets** with those of the **C categ
 
 Source: `Optimal_One_Per_Category_Partitioning`
 
-**Checked 16 solution(s) — Optimal: 16; Fail: 0.**
+**Checked 17 solution(s) — Optimal: 17; Fail: 0.**
 
 | # | Filename | Sum min | Sum max | Disc. | Optimal | Errors |
 |---|---|---|---|---|---|---|
@@ -34,3 +34,4 @@ Source: `Optimal_One_Per_Category_Partitioning`
 | 14 | `c100-m10/range_1-1000/uniform/date.2026-12-18/JSON/c100-m10_uniform_t50050_id3230ea_solution.json` | 50050 | 50050 | 0 | yes | - |
 | 15 | `c100-m10/range_1-10000/uniform/date.2026-03-03/JSON/c100-m10_uniform_t498693_idce0b7f_solution.json` | 498692 | 498693 | 1 | yes | - |
 | 16 | `c100-m10/range_1-100000/uniform/date.2026-12-13/JSON/c100-m10_uniform_t5076940_idd3587c_solution.json` | 5076939 | 5076940 | 1 | yes | - |
+| 17 | `c100-m100/range_1-10000/uniform/date.2026-12-22/JSON/c100-m100_uniform_t500050_idb997a4_solution.json` | 500050 | 500050 | 0 | yes | - |

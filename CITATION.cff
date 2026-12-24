@@ -3,12 +3,12 @@ message: If you use this benchmark dataset in your research, please cite it as f
 
 authors:
 - family-names: mllmso
-  given-names: ""
+  given-names: 
   orcid: https://orcid.org/0009-0005-3698-7366
 
 title: Optimal One-Per-Category Partitioning
-version: 2.0.4
-date-released: 2026-12-21
+version: 2.0.5
+date-released: 2026-12-24
 type: dataset
 license: CC BY 4.0
 
